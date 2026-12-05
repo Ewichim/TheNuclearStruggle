@@ -64,20 +64,3 @@ curl -L -o OPENMC/data/endfb-viii.1-hdf5.tar.xz \
 tar -xJf OPENMC/data/endfb-viii.1-hdf5.tar.xz -C OPENMC/data
 ls OPENMC/data/endfb-viii.1-hdf5/cross_sections.xml    # check
 ```
-
-Optional: the archive used for this project had the SHA-256 checksum below.
-Run the check before deleting the archive. After extracting, you can delete
-the archive to free 9.7 GB.
-
-```bash
-sha256sum OPENMC/data/endfb-viii.1-hdf5.tar.xz
-# b7ad59cb4a3d76d8a291326093a98507f8d24b6e6af629116d3f7dc85f83c4cb
-rm OPENMC/data/endfb-viii.1-hdf5.tar.xz
-```
-
-`OPENMC/tokamak_dagmc/config.yaml` gives the library's location relative to
-that folder (`cross_sections: ../data/endfb-viii.1-hdf5/cross_sections.xml`).
-`nuclear_data_path()` in `workflow.py` turns that into an absolute path, and
-each study passes it to OpenMC. The `OPENMC_CROSS_SECTIONS` environment
-variable is not used. To use a library stored somewhere else, change
-`cross_sections` in `config.yaml`.
