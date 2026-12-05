@@ -1,0 +1,204 @@
+{
+  "cfspopcon_version": "9.0.0",
+  "radas_version": "1!1.0.1",
+  "input": {
+    "algorithms": [
+      "read_atomic_data",
+      "set_up_impurity_concentration_array",
+      "calc_minor_radius_from_inverse_aspect_ratio",
+      "calc_separatrix_elongation_from_areal_elongation",
+      "calc_elongation_at_psi95_from_areal_elongation",
+      "calc_separatrix_triangularity_from_triangularity95",
+      "calc_plasma_volume",
+      "calc_plasma_surface_area",
+      "calc_f_shaping_for_qstar",
+      "calc_q_star_from_plasma_current",
+      "calc_average_ion_mass",
+      "calc_average_ion_temp_from_temperature_ratio",
+      "calc_zeff_and_dilution_due_to_impurities",
+      "calc_plasma_stored_energy",
+      "read_confinement_scalings",
+      "solve_energy_confinement_scaling_for_input_power",
+      "calc_beta_toroidal",
+      "calc_beta_poloidal",
+      "calc_beta_total",
+      "calc_beta_normalized",
+      "define_radial_grid",
+      "calc_analytic_profiles",
+      "calc_bremsstrahlung_radiation",
+      "calc_P_rad_hydrogen_bremsstrahlung",
+      "calc_synchrotron_radiation",
+      "calc_intrinsic_radiated_power_from_core",
+      "calc_bootstrap_fraction",
+      "calc_inductive_plasma_current",
+      "calc_Spitzer_loop_resistivity",
+      "calc_resistivity_trapped_enhancement",
+      "calc_neoclassical_loop_resistivity",
+      "calc_loop_voltage",
+      "calc_ohmic_power",
+      "calc_fusion_power",
+      "calc_auxiliary_power",
+      "calc_fusion_gain",
+      "calc_power_crossing_separatrix",
+      "calc_LH_transition_threshold_power",
+      "calc_ratio_P_LH",
+      "calc_greenwald_density_limit",
+      "calc_greenwald_fraction"
+    ],
+    "grid": {
+      "average_electron_density": {
+        "min": 2.0,
+        "max": 30.0,
+        "num": 141
+      },
+      "average_electron_temp": {
+        "min": 2.0,
+        "max": 25.0,
+        "num": 116
+      }
+    },
+    "major_radius": 3.0,
+    "inverse_aspect_ratio": 0.3333333333333333,
+    "magnetic_field_on_axis": 8.0,
+    "plasma_current": 9000000.0,
+    "areal_elongation": 1.6803481722146076,
+    "elongation_ratio_sep_to_areal": 1.0116950927851411,
+    "elongation_ratio_areal_to_psi95": 1.107052913459036,
+    "triangularity_psi95": 0.2,
+    "triangularity_ratio_sep_to_psi95": 1.5,
+    "fusion_reaction": "DTFusionBoschHale",
+    "heavier_fuel_species_fraction": 0.5,
+    "ion_to_electron_temp_ratio": 1.0,
+    "electron_density_peaking": 1.25,
+    "ion_density_peaking": 1.25,
+    "temperature_peaking": 1.8,
+    "energy_confinement_scaling": "ITER98y2",
+    "confinement_time_scalar": 1.1,
+    "confinement_power_scaling": "H_mode_Martin",
+    "confinement_threshold_scalar": 1.0,
+    "fraction_of_external_power_coupled": 1.0,
+    "intrinsic_impurity_concentration": {
+      "Helium": 0.0,
+      "Beryllium": 0.0
+    },
+    "radiated_power_method": "Radas",
+    "radiated_power_scalar": 1.0,
+    "radas_dir": "CASE_DIR/../radas_dir"
+  },
+  "explorer_machine": {
+    "major_radius_m": 3.0,
+    "minor_radius_m": 1.0,
+    "elongation": 1.7,
+    "toroidal_field_T": 8.0,
+    "plasma_current_MA": 9.0,
+    "H98": 1.1,
+    "deuterium_fraction": 0.5,
+    "coulomb_logarithm": 17.0,
+    "auxiliary_ceiling_MW": 50.0,
+    "fusion_boundary_MW": 0.0,
+    "greenwald_fraction_limit": 1.0,
+    "beta_N_limit": 3.0,
+    "triangularity": 0.3,
+    "H20": 1.0,
+    "density_exponent": 0.4034725202212929,
+    "density_edge_fraction": 0.3,
+    "temperature_exponent": 0.9855951774911527,
+    "temperature_edge_fraction": 0.1,
+    "helium_fraction": 0.0,
+    "beryllium_fraction": 0.0,
+    "h_mode_margin_limit": 1.0,
+    "wall_area_m2": 0.0,
+    "wall_loading_limit": 0.0
+  },
+  "defaults": {
+    "radial_points": 50,
+    "trapped_enhancement_method": 3,
+    "spitzer_coulomb_logarithm": 17,
+    "synchrotron_wall_reflectivity": 0.8
+  },
+  "units": {
+    "fusion_MW": "MW",
+    "neutron_MW": "MW",
+    "alpha_MW": "MW",
+    "ohmic_MW": "MW",
+    "absorbed_MW": "MW",
+    "launched_MW": "MW",
+    "external_MW": "MW",
+    "Q_native": "1",
+    "energy_MJ": "MJ",
+    "tau_s": "s",
+    "loss_MW": "MW",
+    "separatrix_native_MW": "MW",
+    "brem_MW": "MW",
+    "hydrogen_brem_MW": "MW",
+    "synchrotron_MW": "MW",
+    "radiation_MW": "MW",
+    "volume_m3": "m\u00b3",
+    "surface_m2": "m\u00b2",
+    "zeff": "1",
+    "fuel_fraction": "1",
+    "central_temperature_keV": "keV",
+    "central_density_20": "10\u00b2\u2070 m\u207b\u00b3",
+    "density_peak": "1",
+    "temperature_peak": "1",
+    "ion_temperature_keV": "keV",
+    "beta_N": "% m T/MA",
+    "greenwald_fraction": "1",
+    "lh_MW": "MW",
+    "h_mode_margin": "1",
+    "bootstrap_fraction": "1",
+    "fuel_mass_amu": "u",
+    "Q": "1",
+    "aux_MW": "MW",
+    "separatrix_MW": "MW",
+    "line_density_20": "10\u00b2\u2070 m\u207b\u00b3",
+    "atomic_impurity_MW": "MW"
+  },
+  "atomic_data": {
+    "files": {
+      "helium.nc": {
+        "sha256": "7a524acb7ef2906d28b24ba3a82b67cef4734b0038f58061cfb89bbc5a6c1952",
+        "radas_version": "1!1.0.1",
+        "ranges": {
+          "electron_density": [
+            49999999500797.3,
+            2.0000000199681083e+21
+          ],
+          "electron_temp": [
+            0.2000921266122983,
+            15006.865839882254
+          ]
+        },
+        "units": {
+          "electron_density": "1 / meter ** 3",
+          "electron_temp": "electron_volt"
+        }
+      },
+      "beryllium.nc": {
+        "sha256": "5dd95063db591aa5097d76224ff2ed70d74a380f334cae27c99238779ca01c09",
+        "radas_version": "1!1.0.1",
+        "ranges": {
+          "electron_density": [
+            10000000000.0,
+            2.999991332716144e+21
+          ],
+          "electron_temp": [
+            0.2000921266122983,
+            10004.606230728414
+          ]
+        },
+        "units": {
+          "electron_density": "1 / meter ** 3",
+          "electron_temp": "electron_volt"
+        }
+      }
+    },
+    "extrapolated_grid_fraction": 0.8448275862068966
+  },
+  "run_seconds": 12.6,
+  "sha256": {
+    "custom_tokamak_results.json": "f500f1a5945b7956e1b3826d20a3bd9dc3264715beace4a0086b407bd27ed1d2",
+    "custom_tokamak_grid.nc": "ac6cd0d918553bac3121afabde019e99a7b5b00d7ddd1d26f2ba60bdf1bc4517",
+    "custom_tokamak_point.nc": "45626e87424f85d610d5029e0ebc005d70c52b1a9770e2c8c3df48a7fb8d7090"
+  }
+}

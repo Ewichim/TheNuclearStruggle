@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <cross_sections>/home/youeric/nuclear_data/endfb-viii.1/endfb-viii.1-hdf5/cross_sections.xml</cross_sections>
+  <material id="1" name="shielding">
+    <density value="7.8" units="g/cm3"/>
+    <nuclide name="Fe54" wo="0.039518907558947984"/>
+    <nuclide name="Fe56" wo="0.6433107014569371"/>
+    <nuclide name="Fe57" wo="0.015122580295722454"/>
+    <nuclide name="Fe58" wo="0.002047810688392412"/>
+    <nuclide name="Cr50" wo="0.007930004583164795"/>
+    <nuclide name="Cr52" wo="0.1590287884675572"/>
+    <nuclide name="Cr53" wo="0.01837981495548285"/>
+    <nuclide name="Cr54" wo="0.004661391993795167"/>
+    <nuclide name="Ni58" wo="0.07391747582624889"/>
+    <nuclide name="Ni60" wo="0.029453559189152517"/>
+    <nuclide name="Ni61" wo="0.0013016949938263812"/>
+    <nuclide name="Ni62" wo="0.004218304533835887"/>
+    <nuclide name="Ni64" wo="0.0011089654569363368"/>
+  </material>
+  <material id="2" name="cs_magnet">
+    <density value="8.4" units="g/cm3"/>
+    <nuclide name="Cu63" wo="0.410875171231434"/>
+    <nuclide name="Cu65" wo="0.18912482876856598"/>
+    <nuclide name="Fe54" wo="0.015807563023579198"/>
+    <nuclide name="Fe56" wo="0.2573242805827749"/>
+    <nuclide name="Fe57" wo="0.006049032118288983"/>
+    <nuclide name="Fe58" wo="0.0008191242753569648"/>
+    <nuclide name="Cr50" wo="0.003172001833265918"/>
+    <nuclide name="Cr52" wo="0.06361151538702288"/>
+    <nuclide name="Cr53" wo="0.00735192598219314"/>
+    <nuclide name="Cr54" wo="0.0018645567975180666"/>
+    <nuclide name="Ni58" wo="0.029566990330499553"/>
+    <nuclide name="Ni60" wo="0.011781423675661006"/>
+    <nuclide name="Ni61" wo="0.0005206779975305524"/>
+    <nuclide name="Ni62" wo="0.0016873218135343546"/>
+    <nuclide name="Ni64" wo="0.0004435861827745347"/>
+  </material>
+  <material id="3" name="first_wall">
+    <density value="19.3" units="g/cm3"/>
+    <nuclide name="W180" ao="0.0012"/>
+    <nuclide name="W182" ao="0.265"/>
+    <nuclide name="W183" ao="0.1431"/>
+    <nuclide name="W184" ao="0.3064"/>
+    <nuclide name="W186" ao="0.2843"/>
+  </material>
+  <material id="4" name="pf_coils">
+    <density value="8.4" units="g/cm3"/>
+    <nuclide name="Cu63" wo="0.410875171231434"/>
+    <nuclide name="Cu65" wo="0.18912482876856598"/>
+    <nuclide name="Fe54" wo="0.015807563023579198"/>
+    <nuclide name="Fe56" wo="0.2573242805827749"/>
+    <nuclide name="Fe57" wo="0.006049032118288983"/>
+    <nuclide name="Fe58" wo="0.0008191242753569648"/>
+    <nuclide name="Cr50" wo="0.003172001833265918"/>
+    <nuclide name="Cr52" wo="0.06361151538702288"/>
+    <nuclide name="Cr53" wo="0.00735192598219314"/>
+    <nuclide name="Cr54" wo="0.0018645567975180666"/>
+    <nuclide name="Ni58" wo="0.029566990330499553"/>
+    <nuclide name="Ni60" wo="0.011781423675661006"/>
+    <nuclide name="Ni61" wo="0.0005206779975305524"/>
+    <nuclide name="Ni62" wo="0.0016873218135343546"/>
+    <nuclide name="Ni64" wo="0.0004435861827745347"/>
+  </material>
+  <material id="5" name="tf_coils">
+    <density value="8.4" units="g/cm3"/>
+    <nuclide name="Cu63" wo="0.410875171231434"/>
+    <nuclide name="Cu65" wo="0.18912482876856598"/>
+    <nuclide name="Fe54" wo="0.015807563023579198"/>
+    <nuclide name="Fe56" wo="0.2573242805827749"/>
+    <nuclide name="Fe57" wo="0.006049032118288983"/>
+    <nuclide name="Fe58" wo="0.0008191242753569648"/>
+    <nuclide name="Cr50" wo="0.003172001833265918"/>
+    <nuclide name="Cr52" wo="0.06361151538702288"/>
+    <nuclide name="Cr53" wo="0.00735192598219314"/>
+    <nuclide name="Cr54" wo="0.0018645567975180666"/>
+    <nuclide name="Ni58" wo="0.029566990330499553"/>
+    <nuclide name="Ni60" wo="0.011781423675661006"/>
+    <nuclide name="Ni61" wo="0.0005206779975305524"/>
+    <nuclide name="Ni62" wo="0.0016873218135343546"/>
+    <nuclide name="Ni64" wo="0.0004435861827745347"/>
+  </material>
+  <material id="6" name="vacuum_vessel">
+    <density value="7.8" units="g/cm3"/>
+    <nuclide name="Fe54" wo="0.039518907558947984"/>
+    <nuclide name="Fe56" wo="0.6433107014569371"/>
+    <nuclide name="Fe57" wo="0.015122580295722454"/>
+    <nuclide name="Fe58" wo="0.002047810688392412"/>
+    <nuclide name="Cr50" wo="0.007930004583164795"/>
+    <nuclide name="Cr52" wo="0.1590287884675572"/>
+    <nuclide name="Cr53" wo="0.01837981495548285"/>
+    <nuclide name="Cr54" wo="0.004661391993795167"/>
+    <nuclide name="Ni58" wo="0.07391747582624889"/>
+    <nuclide name="Ni60" wo="0.029453559189152517"/>
+    <nuclide name="Ni61" wo="0.0013016949938263812"/>
+    <nuclide name="Ni62" wo="0.004218304533835887"/>
+    <nuclide name="Ni64" wo="0.0011089654569363368"/>
+  </material>
+</materials>

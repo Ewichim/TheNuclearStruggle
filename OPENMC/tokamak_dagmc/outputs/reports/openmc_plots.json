@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "images": [
+    "tokamak_xy.png",
+    "tokamak_xz.png",
+    "tokamak_yz.png",
+    "tokamak_xz_y100.png",
+    "tokamak_xy_z100.png",
+    "tokamak_xy_zminus200.png",
+    "poloidal_zoom.png"
+  ],
+  "h5m_sha256": "9501ab76aaacb562f0883f537f74c6ab5257326b390146fef5dfa34f7b74e889",
+  "transport_validated": false,
+  "cpp_dagmc_initialized": true
+}

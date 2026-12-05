@@ -1,0 +1,543 @@
+{
+  "purpose": "Validated tokamak geometry plus one explicit interior-void volume, so the implicit complement is only the space outside the vessel.",
+  "h5m": "/home/youeric/openmc-projects/ZachClass/OPENMC/slab_comparison/geometry/tokamak_interior_void.h5m",
+  "h5m_sha256": "6758b7d1297eee33931e67556fafed998f021cb22955573fe48752281bad45fd",
+  "built_from": {
+    "repaired_brep": "/home/youeric/openmc-projects/ZachClass/OPENMC/tokamak_dagmc/outputs/repaired/assembly_shared_interfaces_mm.brep",
+    "repaired_brep_sha256": "87a9ffe2746782bab61692b5965bdb1d010e58d6ceaad8c01b95f44bfd8e8a93",
+    "validated_h5m_sha256": "9501ab76aaacb562f0883f537f74c6ab5257326b390146fef5dfa34f7b74e889"
+  },
+  "cad_to_dagmc_version": "0.15.1",
+  "mesh_profile": "coarse",
+  "mesh_sizes_cm": {
+    "min_cm": 0.5,
+    "max_cm": 15.0,
+    "first_wall_cm": 3.0
+  },
+  "faceting_estimate_cm": 1.925127528243259,
+  "interior_void_tag": "void",
+  "interior_void_volume_id": 36,
+  "implicit_complement_cell_id": 37,
+  "cad_volumes_m3": {
+    "cavity_inside_wall": 71.01774552904277,
+    "plasma": 26.335689579506457,
+    "interior_void": 44.68205594953636
+  },
+  "point_checks": {
+    "gap between plasma and inboard wall (R=246 cm)": {
+      "point_mm": [
+        2460.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": true,
+      "expected": true
+    },
+    "gap between plasma and outboard wall (R=367 cm)": {
+      "point_mm": [
+        3670.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": true,
+      "expected": true
+    },
+    "plasma (R=297 cm)": {
+      "point_mm": [
+        2970.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": false,
+      "expected": false
+    },
+    "first wall (R=394 cm)": {
+      "point_mm": [
+        3943.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": false,
+      "expected": false
+    },
+    "blanket (R=450 cm)": {
+      "point_mm": [
+        4500.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": false,
+      "expected": false
+    },
+    "outside the vessel (R=530 cm)": {
+      "point_mm": [
+        5300.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": false,
+      "expected": false
+    },
+    "gap on the other side (x=-367 cm)": {
+      "point_mm": [
+        -3670.0,
+        0.0,
+        0.0
+      ],
+      "inside_void": true,
+      "expected": true
+    },
+    "gap off the y=0 plane (y=367 cm)": {
+      "point_mm": [
+        0.0,
+        3670.0,
+        0.0
+      ],
+      "inside_void": true,
+      "expected": true
+    }
+  },
+  "volume_checks": [
+    {
+      "id": 1,
+      "material": "shielding",
+      "triangle_count": 582928,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 208559471.23301983,
+      "cad_volume_cm3": 208464963.13191345,
+      "mesh_to_cad_relative_difference": 0.0004533524467926764,
+      "validated_h5m_material": "shielding",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 2,
+      "material": "cs_magnet",
+      "triangle_count": 1824,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2175429.352193088,
+      "cad_volume_cm3": 2175560.7665925655,
+      "mesh_to_cad_relative_difference": -6.040483975244815e-05,
+      "validated_h5m_material": "cs_magnet",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 3,
+      "material": "cs_magnet",
+      "triangle_count": 906,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 858767.0414347742,
+      "cad_volume_cm3": 858773.986812855,
+      "mesh_to_cad_relative_difference": -8.087550609880978e-06,
+      "validated_h5m_material": "cs_magnet",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 4,
+      "material": "cs_magnet",
+      "triangle_count": 702,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 540346.5491708658,
+      "cad_volume_cm3": 540455.09570089,
+      "mesh_to_cad_relative_difference": -0.00020084282836374534,
+      "validated_h5m_material": "cs_magnet",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 5,
+      "material": "cs_magnet",
+      "triangle_count": 904,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 858729.4994434601,
+      "cad_volume_cm3": 858773.986812855,
+      "mesh_to_cad_relative_difference": -5.180334998267089e-05,
+      "validated_h5m_material": "cs_magnet",
+      "relative_difference_from_validated_h5m": 2.220446049250313e-16
+    },
+    {
+      "id": 6,
+      "material": "cs_magnet",
+      "triangle_count": 702,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 540353.3483501433,
+      "cad_volume_cm3": 540455.0957008901,
+      "mesh_to_cad_relative_difference": -0.00018826235806845837,
+      "validated_h5m_material": "cs_magnet",
+      "relative_difference_from_validated_h5m": 2.220446049250313e-16
+    },
+    {
+      "id": 7,
+      "material": "first_wall",
+      "triangle_count": 1090858,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 6230761.387310614,
+      "cad_volume_cm3": 6230240.352773205,
+      "mesh_to_cad_relative_difference": 8.362992563792915e-05,
+      "validated_h5m_material": "first_wall",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 8,
+      "material": "pf_coils",
+      "triangle_count": 3612,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 4837995.643117118,
+      "cad_volume_cm3": 4838052.686528284,
+      "mesh_to_cad_relative_difference": -1.1790572542746958e-05,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 9,
+      "material": "pf_coils",
+      "triangle_count": 5836,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 7037135.635107505,
+      "cad_volume_cm3": 7037167.544041141,
+      "mesh_to_cad_relative_difference": -4.534343318707279e-06,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": 3.552713678800501e-15
+    },
+    {
+      "id": 10,
+      "material": "pf_coils",
+      "triangle_count": 1852,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2506804.966550533,
+      "cad_volume_cm3": 2506990.937564657,
+      "mesh_to_cad_relative_difference": -7.418096784372885e-05,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": -3.3306690738754696e-16
+    },
+    {
+      "id": 11,
+      "material": "pf_coils",
+      "triangle_count": 8054,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 11071370.710249076,
+      "cad_volume_cm3": 11071365.210332142,
+      "mesh_to_cad_relative_difference": 4.967695337310118e-07,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": -9.992007221626409e-16
+    },
+    {
+      "id": 12,
+      "material": "pf_coils",
+      "triangle_count": 3610,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 4837994.964840129,
+      "cad_volume_cm3": 4838052.686528284,
+      "mesh_to_cad_relative_difference": -1.1930768822665527e-05,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": -9.992007221626409e-16
+    },
+    {
+      "id": 13,
+      "material": "pf_coils",
+      "triangle_count": 5836,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 7037189.423982342,
+      "cad_volume_cm3": 7037167.544041141,
+      "mesh_to_cad_relative_difference": 3.109197139972153e-06,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": -2.1094237467877974e-15
+    },
+    {
+      "id": 14,
+      "material": "pf_coils",
+      "triangle_count": 1850,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2506759.533019586,
+      "cad_volume_cm3": 2506990.937564657,
+      "mesh_to_cad_relative_difference": -9.230370226065432e-05,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": 6.661338147750939e-16
+    },
+    {
+      "id": 15,
+      "material": "pf_coils",
+      "triangle_count": 8040,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 11071347.939528883,
+      "cad_volume_cm3": 11071365.210332142,
+      "mesh_to_cad_relative_difference": -1.5599524477716287e-06,
+      "validated_h5m_material": "pf_coils",
+      "relative_difference_from_validated_h5m": 8.881784197001252e-16
+    },
+    {
+      "id": 16,
+      "material": "Vacuum",
+      "triangle_count": 9994,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 26260261.204274103,
+      "cad_volume_cm3": 26335689.57950646,
+      "mesh_to_cad_relative_difference": -0.00286411240551121,
+      "validated_h5m_material": "Vacuum",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 17,
+      "material": "tf_coils",
+      "triangle_count": 3234,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553468.716015916,
+      "cad_volume_cm3": 2553601.2838798948,
+      "mesh_to_cad_relative_difference": -5.1914081033666015e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 18,
+      "material": "tf_coils",
+      "triangle_count": 3216,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553483.0242537973,
+      "cad_volume_cm3": 2553601.2838798324,
+      "mesh_to_cad_relative_difference": -4.631092049556251e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 4.440892098500626e-16
+    },
+    {
+      "id": 19,
+      "material": "tf_coils",
+      "triangle_count": 3244,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553460.0511977584,
+      "cad_volume_cm3": 2553601.283879897,
+      "mesh_to_cad_relative_difference": -5.5307256865089194e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -7.771561172376096e-16
+    },
+    {
+      "id": 20,
+      "material": "tf_coils",
+      "triangle_count": 3222,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553465.5748064257,
+      "cad_volume_cm3": 2553601.2838798948,
+      "mesh_to_cad_relative_difference": -5.314419064783582e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 6.661338147750939e-16
+    },
+    {
+      "id": 21,
+      "material": "tf_coils",
+      "triangle_count": 3212,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553500.9862488047,
+      "cad_volume_cm3": 2553601.2838799246,
+      "mesh_to_cad_relative_difference": -3.927693479521821e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -7.771561172376096e-16
+    },
+    {
+      "id": 22,
+      "material": "tf_coils",
+      "triangle_count": 3222,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553468.7676027776,
+      "cad_volume_cm3": 2553601.2838799236,
+      "mesh_to_cad_relative_difference": -5.189387943316248e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -1.1102230246251565e-15
+    },
+    {
+      "id": 23,
+      "material": "tf_coils",
+      "triangle_count": 3226,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553431.854131711,
+      "cad_volume_cm3": 2553601.2838800387,
+      "mesh_to_cad_relative_difference": -6.634933550397903e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -8.881784197001252e-16
+    },
+    {
+      "id": 24,
+      "material": "tf_coils",
+      "triangle_count": 3236,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553524.457445687,
+      "cad_volume_cm3": 2553601.283879884,
+      "mesh_to_cad_relative_difference": -3.0085524581280332e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 25,
+      "material": "tf_coils",
+      "triangle_count": 3232,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553446.041931313,
+      "cad_volume_cm3": 2553601.2838798403,
+      "mesh_to_cad_relative_difference": -6.0793339002218616e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 2.220446049250313e-16
+    },
+    {
+      "id": 26,
+      "material": "tf_coils",
+      "triangle_count": 3236,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553476.79659079,
+      "cad_volume_cm3": 2553601.2838798948,
+      "mesh_to_cad_relative_difference": -4.874969710055854e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 4.440892098500626e-16
+    },
+    {
+      "id": 27,
+      "material": "tf_coils",
+      "triangle_count": 3214,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553483.340847042,
+      "cad_volume_cm3": 2553601.2838798324,
+      "mesh_to_cad_relative_difference": -4.6186941373704826e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 2.220446049250313e-16
+    },
+    {
+      "id": 28,
+      "material": "tf_coils",
+      "triangle_count": 3238,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553512.4096883773,
+      "cad_volume_cm3": 2553601.283879897,
+      "mesh_to_cad_relative_difference": -3.4803472288680304e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 4.440892098500626e-16
+    },
+    {
+      "id": 29,
+      "material": "tf_coils",
+      "triangle_count": 3230,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553513.6251657605,
+      "cad_volume_cm3": 2553601.283879778,
+      "mesh_to_cad_relative_difference": -3.432748666387653e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 2.220446049250313e-16
+    },
+    {
+      "id": 30,
+      "material": "tf_coils",
+      "triangle_count": 3218,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553477.8756836564,
+      "cad_volume_cm3": 2553601.283879918,
+      "mesh_to_cad_relative_difference": -4.832712022850849e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 31,
+      "material": "tf_coils",
+      "triangle_count": 3216,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553469.9995365064,
+      "cad_volume_cm3": 2553601.283879928,
+      "mesh_to_cad_relative_difference": -5.141144948905829e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 9.850570881209109e-07
+    },
+    {
+      "id": 32,
+      "material": "tf_coils",
+      "triangle_count": 3234,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553448.38810423,
+      "cad_volume_cm3": 2553601.2838798943,
+      "mesh_to_cad_relative_difference": -5.9874568762663394e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -2.220446049250313e-16
+    },
+    {
+      "id": 33,
+      "material": "tf_coils",
+      "triangle_count": 3218,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553501.9130559135,
+      "cad_volume_cm3": 2553601.2838799087,
+      "mesh_to_cad_relative_difference": -3.891399359112757e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": 4.829401922812337e-07
+    },
+    {
+      "id": 34,
+      "material": "tf_coils",
+      "triangle_count": 3230,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 2553432.515680993,
+      "cad_volume_cm3": 2553601.2838798277,
+      "mesh_to_cad_relative_difference": -6.609027019999214e-05,
+      "validated_h5m_material": "tf_coils",
+      "relative_difference_from_validated_h5m": -4.414797360907663e-06
+    },
+    {
+      "id": 35,
+      "material": "vacuum_vessel",
+      "triangle_count": 66134,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 9293007.001047214,
+      "cad_volume_cm3": 9290085.08797333,
+      "mesh_to_cad_relative_difference": 0.00031451951690586455,
+      "validated_h5m_material": "vacuum_vessel",
+      "relative_difference_from_validated_h5m": 0.0
+    },
+    {
+      "id": 36,
+      "material": "void",
+      "triangle_count": 550978,
+      "nonmanifold_or_open_edges": 0,
+      "degenerate_triangles": 0,
+      "signed_volume_cm3": 44741823.78964599,
+      "cad_volume_cm3": 44682055.949536376,
+      "mesh_to_cad_relative_difference": 0.0013376251123520255
+    }
+  ],
+  "largest_relative_change_from_validated_h5m": 4.414797360907663e-06,
+  "check_watertight_passed": true,
+  "check_watertight_returncode": 0,
+  "check_watertight_last_lines": [
+    "0/80048 (0%) unmatched edges",
+    "0/258 (0%) unsealed surfaces",
+    "0/36 (0%) unsealed volumes",
+    "leaky surface ids=",
+    "leaky volume ids=",
+    "1.07221 seconds"
+  ]
+}

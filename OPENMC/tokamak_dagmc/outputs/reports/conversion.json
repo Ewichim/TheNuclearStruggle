@@ -1,0 +1,23 @@
+{
+  "fingerprint": {
+    "sources": {
+      "Blanket.step": "89629bfa0898a4f384cd008685c81389f85a11138dba4437f5e808e29a93d5c3",
+      "CS Magnet.step": "9640dc2208d831a41a4bb64370633e723c75efb08d1941e412c168e57c32d964",
+      "first_wall.step": "82cadc3717ae558e5548a7c97eea0b64ae5eaeab11705e4b4d0b0c30e184606f",
+      "PF coils.step": "b6571730602285bcd76b77d391ff6ce6d8eca3d16d44a2ea3e20d47133d6d3ae",
+      "Plamsa.step": "bb8f82627fad86ad83ae49a14bb1957e00240036bb8da906e589a7f1e4df0cba",
+      "Toroidal.step": "473a70742858b684d254a0d2c424bb9f3d49ea7a0f86ada1b040e0d7d77f14dc",
+      "Vaccume Vessel.step": "e8f6009a3c4cd9c4c3432967b6875ddfe037547c494be9d29c881caa2fe36549"
+    },
+    "config_sha256": "4719b416824d46b2325756d7e1a3a86c4b9493f4f2cae1df6e402c3c7c31cc1c"
+  },
+  "cad_to_dagmc_version": "0.15.1",
+  "mesh_profile": "coarse",
+  "mesh_sizes_cm": {
+    "min_cm": 0.5,
+    "max_cm": 15.0,
+    "first_wall_cm": 3.0
+  },
+  "success": true,
+  "h5m_sha256": "9501ab76aaacb562f0883f537f74c6ab5257326b390146fef5dfa34f7b74e889"
+}

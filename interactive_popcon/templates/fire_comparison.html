@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare FIRE physics · POPCON Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('plotly_bundle') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/fire_comparison.js') }}"></script>
+</head>
+<body class="comparison-page">
+  <header class="app-header">
+    <div><h1>Compare FIRE physics</h1><p>FIRE Basic, Advanced{% if benchmark %} and CFS POPCON{% endif %}</p></div>
+    <a href="{{ url_for('index') }}">Back to POPCON Explorer</a>
+  </header>
+  <main class="comparison-content">
+    {% set ref = comparison.reference %}
+    {% set basic = comparison.cases.basic.point %}
+    {% set advanced = comparison.cases.advanced.point %}
+    {% set cfs_case = benchmark.cases[benchmark.default_case] if benchmark else none %}
+    {% set cfs = cfs_case.point if cfs_case else {} %}
+    {% macro number(value) -%}
+      {% if value is none %}—{% else %}{{ "%.2f"|format(value) }}{% endif %}
+    {%- endmacro %}
+    <p class="comparison-lead">
+      At {{ ref.density_20 }} × 10²⁰ m⁻³ and {{ "%g"|format(ref.temperature_keV) }} keV, Basic requires
+      <strong>{{ number(basic.aux_MW) }} MW</strong> of auxiliary heating and Advanced requires
+      <strong>{{ number(advanced.aux_MW) }} MW</strong>.
+      {% if cfs.heating_surplus %}
+        At baseline H98, CFS predicts a <strong>{{ number(-cfs.aux_MW) }} MW</strong> heating surplus.
+      {% elif cfs.valid %}
+        At baseline H98, CFS requires <strong>{{ number(cfs.aux_MW) }} MW</strong>.
+      {% endif %}
+    </p>
+    <section class="comparison-card" aria-labelledby="contour-heading">
+      <div class="comparison-toolbar">
+        <h2 id="contour-heading">FIRE operating contours</h2>
+        <div class="comparison-controls">
+          <label for="comparison-quantity">Quantity <select id="comparison-quantity">
+            {% for key, quantity in comparison.contour_fields.items() %}
+              <option value="{{ key }}">{{ quantity.label }}</option>
+            {% endfor %}
+          </select></label>
+          <label for="comparison-level">Level <select id="comparison-level">
+            <option value="0">0 MW</option><option value="10">10 MW</option>
+            <option value="20" selected>20 MW</option><option value="30">30 MW</option>
+          </select></label>
+          {% if benchmark %}
+            <label for="comparison-h98">CFS H98 <select id="comparison-h98">
+              {% for key, case in benchmark.cases.items() %}
+                <option value="{{ key }}"{% if key == benchmark.default_case %} selected{% endif %}>{{ key }}{% if key == benchmark.default_case %} (baseline){% endif %}</option>
+              {% endfor %}
+            </select></label>
+          {% endif %}
+        </div>
+      </div>
+      <div id="comparison-plot" aria-label="FIRE contours on volume-average temperature and electron density"
+           data-source="{{ url_for('fire_comparison_data') }}"
+           data-point-source="{{ url_for('fire_comparison_point') }}"></div>
+      <p id="comparison-plot-status" class="footnote" role="status">Loading comparison…</p>
+      {% if not benchmark %}
+        <p class="footnote">Saved CFS results are unavailable. The two explorer presets are still available.</p>
+      {% endif %}
+    </section>
+    <section class="comparison-card" aria-labelledby="point-heading">
+      <h2 id="point-heading">Power balance at the marked point</h2>
+      <p id="comparison-point-coordinates">{{ ref.density_20 }} × 10²⁰ m⁻³ · {{ "%g"|format(ref.temperature_keV) }} keV</p>
+      {% if benchmark %}
+        <form id="comparison-point-form" class="comparison-controls">
+          <label>Density (10²⁰ m⁻³)
+            <select name="density_index">
+              {% for density in benchmark.density_20 %}
+                <option value="{{ loop.index0 }}"{% if density == ref.density_20 %} selected{% endif %}>{{ "%g"|format(density) }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <label>Temperature (keV)
+            <select name="temperature_index">
+              {% for temperature in benchmark.temperature_keV %}
+                <option value="{{ loop.index0 }}"{% if temperature == ref.temperature_keV %} selected{% endif %}>{{ "%g"|format(temperature) }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <button type="submit" disabled>Compare grid point</button>
+          <button type="reset" disabled>Restore reference point</button>
+          <span id="comparison-point-request" class="footnote" role="status"></span>
+        </form>
+      {% endif %}
+      <div class="comparison-table" tabindex="0" role="region" aria-labelledby="point-heading">
+        <table>
+          <thead><tr><th scope="col">Quantity</th><th scope="col">Units</th><th scope="col">Basic</th><th scope="col">Advanced</th>
+            {% if benchmark %}<th scope="col" id="comparison-cfs-heading">CFS (H98 {{ benchmark.default_case }})</th>{% endif %}
+            <th scope="col"><a href="{{ fire_report }}">PPPL-3646</a></th></tr></thead>
+          <tbody>
+            {% for label, field, unit, historical in point_rows %}
+              <tr{% if field == "aux_MW" %} class="comparison-emphasis"{% endif %}>
+                <th scope="row">{{ label }}</th><td>{{ unit }}</td>
+                <td data-basic-field="{{ field }}">{{ "Undefined" if field in ("Q", "Q_native") and basic.undefined_Q else number(basic.get(field)) }}</td>
+                <td data-advanced-field="{{ field }}">{{ "Undefined" if field in ("Q", "Q_native") and advanced.undefined_Q else number(advanced.get(field)) }}</td>
+                {% if benchmark %}
+                  <td data-cfs-field="{{ field }}">{{ "Undefined" if field == "Q" and cfs.undefined_Q else number(cfs.get(field)) }}</td>
+                {% endif %}
+                <td>{{ historical or "—" }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% if benchmark %}
+      {% include "fire_comparison_models.html" %}
+    {% endif %}
+  </main>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore steady D–T plasma power balance for the ITER-like reference and FIRE.">
+  <title>Interactive POPCON Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/trace.css') }}">
+  <script>window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']]}, svg: {fontCache: 'local'}, startup: {typeset: false}};</script>
+  <script defer src="{{ url_for('static', filename='vendor/tex-svg.js') }}"></script>
+  <script defer src="/vendor/plotly.min.js"></script>
+  <script defer src="{{ url_for('static', filename='js/workspace.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/model_metadata.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/equations.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/region_explorer.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/plot.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/trace_definitions.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/trace.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div id="header-content">
+      <div><h1>Interactive POPCON Explorer</h1><p>Steady D–T plasma · global power balance</p></div>
+      <div class="machine-control"><label for="machine-select">Machine</label><select id="machine-select" disabled></select></div>
+      <span id="status" class="header-status" role="status" aria-live="polite">Starting local model…</span>
+    </div>
+    <button id="toggle-header" type="button" aria-controls="header-content" aria-expanded="true">Hide header</button>
+  </header>
+  <button id="restore-header" type="button" aria-controls="header-content" aria-expanded="false" aria-label="Restore application header" hidden><span aria-hidden="true"></span></button>
+  <div id="error" class="error-banner" role="alert" hidden></div>
+  <main class="workspace">
+    <section class="panel inputs-panel" aria-labelledby="inputs-title">
+      <div class="panel-heading"><h2 id="inputs-title">Input parameters</h2><span id="machine-context">ITER-like reference</span></div>
+      <div class="panel-scroll">
+        <p id="dirty" class="notice" hidden>Inputs changed. The displayed solution uses the last applied configuration.</p>
+        <form id="machine-form">
+          <div id="physics-tabs" role="tablist" aria-label="FIRE physics" hidden>
+            <button id="basic-tab" type="button" role="tab" data-mode="basic" aria-controls="parameter-groups">Basic physics</button>
+            <button id="advanced-tab" type="button" role="tab" data-mode="advanced" aria-controls="parameter-groups">Advanced physics</button>
+          </div>
+          <div id="parameter-groups"></div>
+        </form>
+        <details id="model-constants"><summary>Constants and model coefficients</summary><p class="footnote">Read-only values from the Python model.</p><div id="constant-groups"></div></details>
+        <details class="assumptions" id="reference-assumptions"><summary>Model assumptions</summary>
+          <p>Uniform density and temperature; pure fully ionized D–T with Tₑ = Tᵢ; elliptical torus; full alpha deposition and auxiliary coupling.</p>
+          <p>No radial profiles, impurity dilution, line radiation, or synchrotron radiation. Classical Ohmic heating; empirical IPB98(y,2) confinement; total thermal loss includes radiation.</p>
+          <p>Operational constraints are simplified. The Martin deuterium threshold screens total loss. These illustrative scenario boundaries are not official ITER requirements or a validated reactor design.</p>
+        </details>
+        <details class="assumptions" id="fire-assumptions" hidden><summary>Applied model assumptions</summary><div id="fire-description"></div></details>
+        <details class="assumptions" id="fire-history" hidden><summary>FIRE design and historical references</summary><div id="fire-history-content"></div></details>
+      </div>
+      <div class="input-actions"><button id="calculate" class="primary" form="machine-form" type="submit">Calculate POPCON</button><button id="reset" type="button">Reset defaults</button><a id="fire-comparison-link" href="{{ url_for('fire_comparison') }}">Compare FIRE physics</a></div>
+    </section>
+
+    <div class="panel-divider" data-divider="0" role="separator" aria-label="Resize input and equation panels" aria-orientation="vertical" tabindex="0"></div>
+    <section class="panel equations-panel" aria-labelledby="equations-title">
+      <div class="panel-heading"><h2 id="equations-title">Physics equation explorer</h2></div>
+      <div id="equation-view" class="panel-scroll">
+        <p id="equation-point" class="equation-intro">Waiting for operating point…</p>
+        <div id="equation-cards"></div>
+        <p class="footnote">Equations and coefficients are implemented in <code>physics.py</code>. Values use the applied configuration.</p>
+      </div>
+      <div id="trace-view" hidden>
+        <div class="trace-toolbar">
+          <h3 id="trace-title"></h3>
+          <p id="trace-context"></p>
+          <div class="trace-controls">
+            <button id="trace-previous" type="button">Previous step</button>
+            <button id="trace-next" class="primary" type="button">Next step</button>
+            <button id="trace-play" type="button">Play all</button>
+            <button id="trace-pause" type="button" hidden>Pause</button>
+            <button id="trace-show-all" type="button">Show all steps</button>
+            <button id="trace-restart" type="button">Restart</button>
+            <label>Speed <select id="trace-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+            <button id="trace-exit" class="primary" type="button">Exit trace</button>
+          </div>
+          <div class="trace-progress"><progress id="trace-progress" aria-label="Trace progress"></progress><span id="trace-progress-label" role="status"></span></div>
+          <label class="trace-jump">Go to step <select id="trace-jump"></select></label>
+          <div class="trace-key" aria-label="Variable categories"><span class="trace-chip fixed">Fixed input</span><span class="trace-chip sweep">Sweep variable</span><span class="trace-chip derived">Derived quantity</span><span class="trace-chip constant">Read-only constant</span><span class="trace-chip coefficient">Model coefficient</span></div>
+        </div>
+        <div id="trace-canvas" class="panel-scroll"></div>
+      </div>
+    </section>
+
+    <div class="panel-divider" data-divider="1" role="separator" aria-label="Resize equation and POPCON panels" aria-orientation="vertical" tabindex="0"></div>
+    <section class="panel plot-panel" aria-labelledby="plot-title">
+      <div class="panel-heading plot-heading">
+        <h2 id="plot-title">Interactive POPCON</h2>
+        <button id="edit-view" class="primary" type="button" aria-controls="plot-edit">Edit POPCON view</button>
+        <button id="return-view" class="primary" type="button" aria-controls="plot-view" hidden>Return to POPCON</button>
+      </div>
+      <div id="plot-view" class="panel-scroll plot-view">
+        <div class="plot-intro"><span id="applied-caption">Calculating reference scenario…</span><div class="plot-actions"><button id="reset-view" class="small" type="button">Reset view</button><button id="export-popcon" class="small" type="button" disabled>Export POPCON</button></div></div>
+        <div id="display-switch" class="display-switch" role="group" aria-label="Displayed POPCON" hidden>
+          <span>Displayed POPCON</span>
+          <button type="button" class="small" data-display="model" aria-pressed="true">Explorer model</button>
+          <button type="button" class="small" data-display="cfs" aria-pressed="false">CFS POPCON</button>
+          <button type="button" class="small" data-display="compare" aria-pressed="false">Compare models</button>
+        </div>
+        <div id="compare-controls" class="compare-controls" hidden>
+          <label for="compare-quantity">Quantity</label>
+          <select id="compare-quantity"><option value="">Choose a quantity…</option></select>
+          <label for="compare-levels">Levels</label>
+          <input id="compare-levels" type="text" placeholder="e.g. 50, 100, 200" aria-describedby="compare-status">
+          <span id="compare-status" role="status"></span>
+        </div>
+        <div id="cfs-notice" class="notice" hidden></div>
+        <p id="export-status" role="status" hidden></p>
+        <div id="popcon" aria-label="Plasma temperature versus electron density contour plot"></div>
+        <div id="graph-divider" role="separator" aria-label="Resize POPCON graph height" aria-orientation="horizontal" tabindex="0"></div>
+        <p id="trace-plot-status" aria-live="polite" hidden></p>
+        <div class="selected-point">
+          <div class="point-caption"><span class="eyebrow">Selected operating point</span><strong id="point-caption">Waiting for calculation…</strong><span id="point-pending" role="status" hidden>Updating point…</span></div>
+          <div id="point-summary" class="point-summary" hidden></div>
+          <details class="point-inspector">
+            <summary>Inspect operating point</summary>
+            <form id="point-form" class="point-controls"></form>
+          </details>
+        </div>
+        <div id="point-warnings" aria-live="polite"></div>
+        <div id="plot-tabs" class="plot-tabs" role="tablist" aria-label="Plot exploration">
+          <button id="lines-tab" type="button" role="tab" aria-controls="lines-panel" aria-selected="true">Lines and regions</button>
+          <button id="region-tab" type="button" role="tab" aria-controls="region-explorer" aria-selected="false" tabindex="-1">Region explorer</button>
+        </div>
+        <section id="lines-panel" role="tabpanel" aria-labelledby="lines-tab">
+          <div id="highlight-tools" hidden>
+            <span id="highlight-status" role="status"></span>
+            <button id="explain-highlight" class="small" type="button">Explain derivation</button>
+            <button id="clear-highlight" class="small" type="button">Clear highlight</button>
+          </div>
+          <div id="plot-legend" class="plot-legend">
+          <div id="legend-entries"></div>
+          <p id="legend-message" role="status" hidden></p>
+          </div>
+        </section>
+        <section id="region-explorer" role="tabpanel" aria-labelledby="region-tab" hidden>
+          <div id="region-conditions"></div>
+          <div class="region-actions">
+            <button id="add-region-condition" class="small" type="button">Add condition</button>
+            <button id="clear-region-conditions" class="small" type="button">Clear conditions</button>
+          </div>
+          <div class="region-settings">
+            <label><input type="checkbox" id="region-respect"> Respect configured operating constraints</label>
+            <label><input type="checkbox" id="region-visible" checked> Show region on plot</label>
+            <label>Shading color <input type="color" id="region-color" value="#338a75"></label>
+            <label>Shading opacity <input type="range" id="region-opacity" min="0.05" max="0.80" step="0.05" value="0.35"></label>
+          </div>
+          <p id="region-summary" class="notice" role="status"></p>
+          <p class="footnote">Required auxiliary power is signed. Add a lower bound of 0 MW to select points that can use supplied auxiliary heating.</p>
+        </section>
+        <p class="plot-hint">Click to inspect · drag to zoom · shift-drag to pan · camera to export</p>
+        <p id="outside-grid" class="notice" hidden>Selected point is outside this plot. Its exact calculation is shown in the equation explorer.</p>
+      </div>
+      <div id="plot-edit" class="panel-scroll plot-edit" hidden>
+        <section class="plot-controls" aria-labelledby="contour-title">
+          <h3 id="contour-title">Performance contours</h3>
+          <div id="contour-list"></div>
+        </section>
+        <section class="plot-controls" aria-labelledby="quantities-title">
+          <h3 id="quantities-title">Add a physical quantity</h3>
+          <div class="add-contour"><label class="sr-only" for="quantity-select">Quantity to add</label><select id="quantity-select"></select><button id="add-contour" type="button">Add contour</button></div>
+        </section>
+        <section class="plot-controls" aria-labelledby="boundaries-title">
+          <h3 id="boundaries-title">Operational boundaries</h3>
+          <div id="boundary-list" class="display-grid"></div>
+        </section>
+        <section class="plot-controls" aria-labelledby="regions-title">
+          <h3 id="regions-title">Physical regions</h3>
+          <div id="region-list" class="display-grid"></div>
+        </section>
+        <section class="plot-controls" id="targets-section" aria-labelledby="targets-title" hidden>
+          <h3 id="targets-title">Historical performance targets</h3>
+          <div id="target-list" class="display-grid"></div>
+        </section>
+        <section class="plot-controls" aria-labelledby="appearance-title">
+          <h3 id="appearance-title">Plot appearance</h3>
+          <div id="appearance-list" class="appearance-list"></div>
+          <button id="reset-layout" class="small" type="button">Restore workspace layout</button>
+        </section>
+        <details class="plot-controls"><summary>Numerical checks &amp; warnings</summary><p id="consistency"></p><div id="grid-warnings"></div></details>
+      </div>
+    </section>
+  </main>
+  <div id="help-tooltip" role="tooltip" hidden></div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{% set basic_machine = comparison.configurations.basic.machine %}
+{% set advanced_machine = comparison.configurations.advanced.machine %}
+{% set cfs_input = metadata.input %}
+{% set cfs_geometry = metadata.geometry %}
+{% set source = "https://github.com/cfs-energy/cfspopcon/tree/527ce6bd490a003a56e336dfa9a0949cd8d7ed1a/cfspopcon/formulas" %}
+{% macro mixture(deuterium) -%}{{ "%g"|format(100 * deuterium) }}:{{ "%g"|format(100 * (1 - deuterium)) }} D:T{%- endmacro %}
+{% macro impurity(fraction, species) -%}{{ "%g"|format(100 * fraction) }}% {{ species }}{%- endmacro %}
+{% set cfs_impurities %}
+  {% for species, fraction in cfs_input.intrinsic_impurity_concentration.items() %}
+    {{ impurity(fraction, {"Helium": "He", "Beryllium": "Be"}.get(species, species)) }}{% if not loop.last %}, {% endif %}
+  {% endfor %}
+{% endset %}
+<details class="comparison-card comparison-details">
+  <summary>Inputs used in each calculation</summary>
+  <div class="comparison-table" tabindex="0" role="region" aria-label="Model inputs">
+    <table>
+      <thead><tr><th scope="col">Parameter</th><th scope="col">Basic</th><th scope="col">Advanced</th>
+        <th scope="col">CFS POPCON</th></tr></thead>
+      <tbody>
+        {% for label, left, middle, right in [
+          ("R, major radius (m)", basic_machine.major_radius_m, advanced_machine.major_radius_m, cfs_input.major_radius),
+          ("a, minor radius (m)", basic_machine.minor_radius_m, advanced_machine.minor_radius_m, "%.4g"|format(cfs_geometry.minor_radius)),
+          ("Toroidal field (T)", basic_machine.toroidal_field_T, advanced_machine.toroidal_field_T, cfs_input.magnetic_field_on_axis),
+          ("Plasma current (MA)", basic_machine.plasma_current_MA, advanced_machine.plasma_current_MA, cfs_input.plasma_current / 1e6),
+          ("Separatrix elongation κ", basic_machine.elongation, advanced_machine.elongation, number(cfs_geometry.separatrix_elongation)),
+          ("κ at 95% flux", "Not modeled", "Not modeled", number(cfs_geometry.elongation_psi95)),
+          ("Separatrix triangularity δ", "Not modeled", advanced_machine.triangularity, number(cfs_geometry.separatrix_triangularity)),
+          ("δ at 95% flux", "Not modeled", "Not modeled", cfs_input.triangularity_psi95),
+          ("Areal elongation κA", number(basic.areal_elongation), number(advanced.areal_elongation), number(cfs_input.areal_elongation)),
+          ("Geometry", "Elliptical torus", "Triangular boundary integral", "Analytic system-code formulas"),
+          ("Density profile inputs", "Uniform", "Exponent %g, edge fraction %g"|format(advanced_machine.density_exponent, advanced_machine.density_edge_fraction), "Electron peak %g, fuel peak %g"|format(cfs_input.electron_density_peaking, cfs_input.ion_density_peaking)),
+          ("Temperature profile inputs", "Uniform", "Exponent %g, edge fraction %g"|format(advanced_machine.temperature_exponent, advanced_machine.temperature_edge_fraction), "Peak-to-average %g"|format(cfs_input.temperature_peaking)),
+          ("Electron density / temperature peaks (derived ratios)", "%g / %g"|format(basic.density_peak, basic.temperature_peak), "%.2f / %.2f"|format(advanced.density_peak, advanced.temperature_peak), "%g / %g"|format(cfs.density_peak, cfs.temperature_peak)),
+          ("Ion-to-electron temperature ratio", "1 (fixed)", "1 (fixed)", cfs_input.ion_to_electron_temp_ratio),
+          ("Fuel mixture", mixture(basic_machine.deuterium_fraction), mixture(advanced_machine.deuterium_fraction), mixture(1 - cfs_input.heavier_fuel_species_fraction)),
+          ("Impurity concentrations", "Not modeled", impurity(advanced_machine.helium_fraction, "He") ~ ", " ~ impurity(advanced_machine.beryllium_fraction, "Be"), cfs_impurities),
+          ("Confinement fit", "IPB98(y,2)", "ITPA20", cfs_input.energy_confinement_scaling),
+          ("Confinement multiplier", "H98 = %g"|format(basic_machine.H98), "H20 = %g"|format(advanced_machine.H20), "H98 = " ~ benchmark.default_case),
+          ("Ohmic heating", "Classical, uniform", "Conductivity-weighted", "Neoclassical loop resistivity"),
+          ("Coulomb logarithm ln Λ", basic_machine.coulomb_logarithm, advanced_machine.coulomb_logarithm, "%s (fixed)"|format(metadata.defaults.spitzer_coulomb_logarithm)),
+          ("Core radiation", "Bremsstrahlung", "Bremsstrahlung", cfs_input.radiated_power_method ~ " × " ~ cfs_input.radiated_power_scalar),
+          ("Auxiliary absorption efficiency", "100% (fixed)", "100% (fixed)", "%g%%"|format(100 * cfs_input.fraction_of_external_power_coupled)),
+          ("L–H threshold multiplier", "1 (fixed)", "1 (fixed)", cfs_input.confinement_threshold_scalar),
+          ("Radial integration", "Uniform state", "96 Gauss–Legendre nodes", "%s profile knots"|format(metadata.defaults.radial_points))
+        ] %}
+          <tr><th scope="row">{{ label }}</th><td>{{ left }}</td><td>{{ middle }}</td>
+            <td{% if label == "Confinement multiplier" %} id="comparison-input-h98"{% endif %}>{{ right }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</details>
+<details class="comparison-card comparison-details">
+  <summary>Equations and physical assumptions</summary>
+  <div class="comparison-table" tabindex="0" role="region" aria-label="Physics equations and assumptions">
+    <table>
+      <thead><tr><th scope="col">Component</th><th scope="col">Basic</th><th scope="col">Advanced</th>
+        <th scope="col">CFS POPCON</th><th scope="col">Effect on the comparison</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Geometry</th>
+          <td>A = πκa², V = 2πRA. Rotate the ellipse perimeter to get surface area.</td>
+          <td>Integrate the triangular boundary. V = 2π∫R dA and surface area = 2π∮R ds.</td>
+          <td>Uses A = πa²κA and V = 2πRA[1 − (1 − 8/(3π))a/R]. Surface area is 2πRaκA[π + 2 − (π − 2)a/R]. These formulas use a fixed shaping correction.</td>
+          <td>Volume multiplies fusion, radiation and stored energy. Surface area enters the L–H threshold. <a href="{{ source }}/geometry/analytical.py">CFS geometry</a></td></tr>
+        <tr><th scope="row">Profiles</th>
+          <td>Uniform density and temperature.</td>
+          <td>Volume-normalized finite-edge shapes with shell weights from the triangular geometry.</td>
+          <td>X(ρ) = ⟨X⟩p(1 − ρ²)<sup>p−1</sup>, where p is the peaking ratio. Trapezoidal quadrature uses dV ≈ 2Vρ dρ.</td>
+          <td>Peaking changes density-squared reaction and radiation rates. Central and density-weighted temperatures differ from volume averages. <a href="{{ source }}/plasma_profiles/plasma_profiles.py">CFS profiles</a></td></tr>
+        <tr><th scope="row">Fusion power</th>
+          <td>Uniform nD nT ⟨σv⟩(Ti) × V.</td>
+          <td>Integrates local nD nT ⟨σv⟩ over shaped volume shells with He and Be dilution.</td>
+          <td>Integrates the same D–T Bosch–Hale fit with its own fuel and temperature profiles. Assigns 20% of fusion energy to alphas, versus 3.5/17.6 in the explorer.</td>
+          <td>Fuel fraction enters quadratically. Hot core temperatures can change reactivity at the same volume-average temperature. <a href="{{ source }}/fusion_power">CFS fusion power</a> · <a href="https://doi.org/10.1088/0029-5515/32/4/I07">Bosch–Hale</a></td></tr>
+        <tr><th scope="row">Stored thermal energy</th>
+          <td>W = 3nₑTV for uniform pure D–T.</td>
+          <td>W = 1.5∫(nₑ + nᵢ)T dV, with ion density including impurities.</td>
+          <td>W = 1.5V(⟨nₑ⟩⟨Tₑ⟩ + ⟨nᵢ⟩⟨Tᵢ⟩), with fuel and impurity ions counted.</td>
+          <td>Multiplying separate averages drops the density–temperature covariance. Temperatures are energies in these expressions. <a href="{{ source }}/energy_confinement/plasma_stored_energy.py">CFS stored energy</a></td></tr>
+        <tr><th scope="row">Composition and radiation</th>
+          <td>Pure D–T. Bremsstrahlung ∝ nₑ²√Tₑ.</td>
+          <td>Fully ionized He and Be reduce the fuel density. Bremsstrahlung includes Z<sub>eff</sub>.</td>
+          <td>Coronal mean charges set fuel dilution and Z<sub>eff</sub>. Core radiation sums fuel bremsstrahlung, synchrotron and RADAS impurity line and continuum losses.</td>
+          <td>Radiation takes power from the core. The standalone CFS Z<sub>eff</sub>-weighted bremsstrahlung estimate overlaps the atomic contribution. <a href="{{ source }}/radiated_power/intrinsic_radiated_power_from_core.py">CFS radiation</a></td></tr>
+        <tr><th scope="row">Ohmic heating</th>
+          <td>Classical Spitzer resistivity at the average temperature and PΩ = I²R<sub>p</sub>.</td>
+          <td>Area-integrates conductivity. Uses the total plasma current.</td>
+          <td>Spitzer at average Tₑ, corrected for Z<sub>eff</sub> and trapping. Uses I<sub>ind</sub> = Iₚ(1 − f<sub>BS</sub>) in PΩ = I<sub>ind</sub>²R<sub>p</sub>.</td>
+          <td>Trapping increases loop resistivity. Bootstrap current reduces the part of current that contributes to Ohmic heating. <a href="{{ source }}/plasma_current">CFS plasma current</a> · <a href="https://library.psfc.mit.edu/catalog/online_pubs/MFE_formulary_2014.pdf">MIT formulary §5.6</a></td></tr>
+        <tr><th scope="row">Energy confinement</th>
+          <td>IPB98(y,2), coefficient 0.0562, P exponent −0.69. Uses line-average density and κA.</td>
+          <td>ITPA20, coefficient 0.053, P exponent −0.669. Uses line-average density, volume elongation and triangularity.</td>
+          <td>Uses the IPB98(y,2) coefficients with volume-average electron density and κA.</td>
+          <td>Each solves W = τ<sub>E</sub>P using its own power convention. H20 and H98 multiply different fits. <a href="{{ source }}/energy_confinement">CFS confinement</a> · <a href="https://doi.org/10.1088/1741-4326/abdb91">ITPA20, Eq. 7</a></td></tr>
+        <tr><th scope="row">Power balance</th>
+          <td>Confinement power is total loss. P<sub>sep</sub> = P<sub>loss</sub> − P<sub>rad</sub>.</td>
+          <td>Confinement power is nonradiative transport. Adds radiation to obtain total loss.</td>
+          <td>CFS P<sub>in</sub> is total loss from confinement. Native separatrix power and auxiliary heating are clipped at zero.</td>
+          <td>All signed balances use P<sub>aux,req</sub> = P<sub>loss</sub> − P<sub>α</sub> − PΩ. A negative value means surplus heating at that state. <a href="{{ source }}/auxiliary_power/auxiliary_power.py">CFS auxiliary power</a></td></tr>
+        <tr><th scope="row">Fusion gain</th>
+          <td colspan="2">Q = P<sub>fus</sub>/P<sub>aux,req</sub> for positive required absorbed power.</td>
+          <td>Q = P<sub>fus</sub>/max(PΩ + P<sub>aux,launched</sub>, 1 W).</td>
+          <td>The overlay uses the explorer’s definition for all three models. The point table also shows native CFS gain. <a href="{{ source }}/fusion_power/fusion_gain.py">CFS gain</a></td></tr>
+        <tr><th scope="row">Operational thresholds</th>
+          <td>Greenwald uses chord density. β<sub>N</sub> uses toroidal beta. Martin screen uses total loss.</td>
+          <td>Same density and beta conventions. Compares separatrix power to isotope-corrected Martin threshold.</td>
+          <td>Greenwald uses volume density. β<sub>N</sub> uses total-field beta. The isotope-corrected Martin threshold includes a Ryter low-density branch and uses separatrix power for the margin.</td>
+          <td>These are empirical screens. Their values are sensitive to the density and power conventions. <a href="{{ source }}/separatrix_conditions/threshold_power.py">CFS threshold</a> · <a href="https://doi.org/10.1088/1742-6596/123/1/012033">Martin–Takizuka</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</details>

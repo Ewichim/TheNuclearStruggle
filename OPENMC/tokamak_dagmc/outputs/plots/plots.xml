@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plots>
+  <plot id="1" filename="tokamak_xy_raw" color_by="cell" type="slice" basis="xy">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 0 0</origin>
+    <width>1317.6000000000001 1317.6000000000001</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="2" filename="tokamak_xz_raw" color_by="cell" type="slice" basis="xz">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 0 0</origin>
+    <width>1317.6000000000001 922.32</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="3" filename="tokamak_yz_raw" color_by="cell" type="slice" basis="yz">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 0 0</origin>
+    <width>1317.6000000000001 922.32</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="4" filename="tokamak_xz_y100_raw" color_by="cell" type="slice" basis="xz">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 100 0</origin>
+    <width>1317.6000000000001 922.32</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="5" filename="tokamak_xy_z100_raw" color_by="cell" type="slice" basis="xy">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 0 100</origin>
+    <width>1317.6000000000001 1317.6000000000001</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="6" filename="tokamak_xy_zminus200_raw" color_by="cell" type="slice" basis="xy">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>0 0 -200</origin>
+    <width>1317.6000000000001 1317.6000000000001</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+  <plot id="7" filename="poloidal_zoom_raw" color_by="cell" type="slice" basis="xz">
+    <pixels>1200 1200</pixels>
+    <background>255 255 255</background>
+    <origin>325 0 0</origin>
+    <width>220 180</width>
+    <color id="1" rgb="223 182 76"/>
+    <color id="2" rgb="165 93 196"/>
+    <color id="3" rgb="165 93 196"/>
+    <color id="4" rgb="165 93 196"/>
+    <color id="5" rgb="165 93 196"/>
+    <color id="6" rgb="165 93 196"/>
+    <color id="7" rgb="216 77 71"/>
+    <color id="8" rgb="83 169 107"/>
+    <color id="9" rgb="83 169 107"/>
+    <color id="10" rgb="83 169 107"/>
+    <color id="11" rgb="83 169 107"/>
+    <color id="12" rgb="83 169 107"/>
+    <color id="13" rgb="83 169 107"/>
+    <color id="14" rgb="83 169 107"/>
+    <color id="15" rgb="83 169 107"/>
+    <color id="16" rgb="122 207 227"/>
+    <color id="17" rgb="217 136 66"/>
+    <color id="18" rgb="217 136 66"/>
+    <color id="19" rgb="217 136 66"/>
+    <color id="20" rgb="217 136 66"/>
+    <color id="21" rgb="217 136 66"/>
+    <color id="22" rgb="217 136 66"/>
+    <color id="23" rgb="217 136 66"/>
+    <color id="24" rgb="217 136 66"/>
+    <color id="25" rgb="217 136 66"/>
+    <color id="26" rgb="217 136 66"/>
+    <color id="27" rgb="217 136 66"/>
+    <color id="28" rgb="217 136 66"/>
+    <color id="29" rgb="217 136 66"/>
+    <color id="30" rgb="217 136 66"/>
+    <color id="31" rgb="217 136 66"/>
+    <color id="32" rgb="217 136 66"/>
+    <color id="33" rgb="217 136 66"/>
+    <color id="34" rgb="217 136 66"/>
+    <color id="35" rgb="113 139 183"/>
+    <color id="36" rgb="242 242 242"/>
+    <color id="10000" rgb="242 242 242"/>
+  </plot>
+</plots>

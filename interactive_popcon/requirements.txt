@@ -1,0 +1,5 @@
+numpy>=2.0
+Flask>=3.1,<4
+matplotlib>=3.9
+plotly>=7.2,<8
+pytest>=8,<10

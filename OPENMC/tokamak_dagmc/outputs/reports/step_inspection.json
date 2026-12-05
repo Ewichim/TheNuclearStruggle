@@ -1,0 +1,6287 @@
+{
+  "fingerprint": {
+    "sources": {
+      "Blanket.step": "89629bfa0898a4f384cd008685c81389f85a11138dba4437f5e808e29a93d5c3",
+      "CS Magnet.step": "9640dc2208d831a41a4bb64370633e723c75efb08d1941e412c168e57c32d964",
+      "first_wall.step": "82cadc3717ae558e5548a7c97eea0b64ae5eaeab11705e4b4d0b0c30e184606f",
+      "PF coils.step": "b6571730602285bcd76b77d391ff6ce6d8eca3d16d44a2ea3e20d47133d6d3ae",
+      "Plamsa.step": "bb8f82627fad86ad83ae49a14bb1957e00240036bb8da906e589a7f1e4df0cba",
+      "Toroidal.step": "473a70742858b684d254a0d2c424bb9f3d49ea7a0f86ada1b040e0d7d77f14dc",
+      "Vaccume Vessel.step": "e8f6009a3c4cd9c4c3432967b6875ddfe037547c494be9d29c881caa2fe36549"
+    },
+    "config_sha256": "4719b416824d46b2325756d7e1a3a86c4b9493f4f2cae1df6e402c3c7c31cc1c"
+  },
+  "components": [
+    {
+      "file": "Blanket.step",
+      "tag": "shielding",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "Blanket.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 208464963131.9135,
+          "bbox_mm": {
+            "min": [
+              -5020.000000100002,
+              -5020.000000100002,
+              -2971.3871312502106
+            ],
+            "max": [
+              5020.000000100001,
+              5020.000000100002,
+              2968.309830916781
+            ],
+            "size": [
+              10040.000000200002,
+              10040.000000200003,
+              5939.696962166991
+            ]
+          },
+          "center_of_mass_mm": [
+            -1.967279123879831,
+            -4.727776257515367e-13,
+            -1.5386501667126729
+          ],
+          "face_count": 12,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 6883063.214027574,
+          "minimum_edge_length_mm": 422.8246863597026,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 806.1570535209431
+        }
+      ],
+      "import_success": true,
+      "solid_count": 1,
+      "shell_count": 2,
+      "face_count": 12,
+      "bbox_mm": {
+        "min": [
+          -5020.000000100002,
+          -5020.000000100002,
+          -2971.3871312502106
+        ],
+        "max": [
+          5020.000000100001,
+          5020.000000100002,
+          2968.309830916781
+        ],
+        "size": [
+          10040.000000200002,
+          10040.000000200003,
+          5939.696962166991
+        ]
+      },
+      "center_of_mass_mm": [
+        -1.967279123879831,
+        -4.727776257515367e-13,
+        -1.5386501667126729
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1951.5386501667201
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671432
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            1948.46134983329
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 208464963131.9135,
+      "angular_probe": {
+        "seed_mm": [
+          2081.872909740469,
+          0,
+          -2228.9250109793365
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "CS Magnet.step",
+      "tag": "cs_magnet",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "CS Magnet.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2175560766.5925665,
+          "bbox_mm": {
+            "min": [
+              -750.0,
+              -750.0,
+              -950.0
+            ],
+            "max": [
+              750.0,
+              750.0,
+              950.0
+            ],
+            "size": [
+              1500.0,
+              1500.0,
+              1900.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.224682620186676e-14,
+            -7.39432414341895e-14,
+            -2.8054907583939948e-14
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 1145031.9824171397,
+          "minimum_edge_length_mm": 1900.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 262.81179138322005
+        },
+        {
+          "id": "CS Magnet.step:2",
+          "number": 2,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 858773986.8128549,
+          "bbox_mm": {
+            "min": [
+              -750.0,
+              -750.0,
+              1300.0
+            ],
+            "max": [
+              750.0,
+              750.0,
+              2050.0
+            ],
+            "size": [
+              1500.0,
+              1500.0,
+              750.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.66304055118574e-14,
+            -1.0049913074101587e-13,
+            1675.0
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 1145031.9824171397,
+          "minimum_edge_length_mm": 750.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 216.82464454976306
+        },
+        {
+          "id": "CS Magnet.step:3",
+          "number": 3,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 540455095.7008901,
+          "bbox_mm": {
+            "min": [
+              -750.0,
+              -750.0,
+              2400.0
+            ],
+            "max": [
+              750.0,
+              750.0,
+              2872.0
+            ],
+            "size": [
+              1500.0,
+              1500.0,
+              472.0
+            ]
+          },
+          "center_of_mass_mm": [
+            7.587678593776133e-14,
+            -4.0793003216286574e-14,
+            2635.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 1145031.9824171397,
+          "minimum_edge_length_mm": 472.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 185.27670527670531
+        },
+        {
+          "id": "CS Magnet.step:4",
+          "number": 4,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 858773986.812855,
+          "bbox_mm": {
+            "min": [
+              -750.0,
+              -750.0,
+              -2050.0
+            ],
+            "max": [
+              750.0,
+              750.0,
+              -1300.0
+            ],
+            "size": [
+              1500.0,
+              1500.0,
+              750.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.66304055118574e-14,
+            -1.0049913074101585e-13,
+            -1675.0
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 1145031.9824171397,
+          "minimum_edge_length_mm": 750.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 216.8246445497631
+        },
+        {
+          "id": "CS Magnet.step:5",
+          "number": 5,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 540455095.7008901,
+          "bbox_mm": {
+            "min": [
+              -750.0,
+              -750.0,
+              -2872.0
+            ],
+            "max": [
+              750.0,
+              750.0,
+              -2400.0
+            ],
+            "size": [
+              1500.0,
+              1500.0,
+              472.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.528932743481789e-14,
+            -8.66300167383522e-14,
+            -2635.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 1145031.9824171397,
+          "minimum_edge_length_mm": 472.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 185.27670527670531
+        }
+      ],
+      "import_success": true,
+      "solid_count": 5,
+      "shell_count": 5,
+      "face_count": 20,
+      "bbox_mm": {
+        "min": [
+          -750.0,
+          -750.0,
+          -2872.0
+        ],
+        "max": [
+          750.0,
+          750.0,
+          2872.0
+        ],
+        "size": [
+          1500.0,
+          1500.0,
+          5744.0
+        ]
+      },
+      "center_of_mass_mm": [
+        1.0583558886551937e-13,
+        -7.165343268568334e-14,
+        -2.944990298866626e-13
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2872.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2872.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            1300.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2872.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2400.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2872.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1300.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2872.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -2400.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 4974018931.620056,
+      "angular_probe": {
+        "seed_mm": [
+          446.4882943143813,
+          0,
+          -1436.0
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "first_wall.step",
+      "tag": "first_wall",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "first_wall.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 6230240352.77224,
+          "bbox_mm": {
+            "min": [
+              -3957.63054614258,
+              -3957.63054624258,
+              -2126.538650266738
+            ],
+            "max": [
+              3957.63054624258,
+              3957.63054624258,
+              2123.4613499332886
+            ],
+            "size": [
+              7915.26109238516,
+              7915.26109248516,
+              4250.000000200027
+            ]
+          },
+          "center_of_mass_mm": [
+            -1.6595435943573747e-11,
+            2.1381449500876036e-12,
+            -1.538650166734476
+          ],
+          "face_count": 20,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 6753220.009270704,
+          "minimum_edge_length_mm": 411.0162332551783,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 29.998730120398054
+        }
+      ],
+      "import_success": true,
+      "solid_count": 1,
+      "shell_count": 2,
+      "face_count": 20,
+      "bbox_mm": {
+        "min": [
+          -3957.63054614258,
+          -3957.63054624258,
+          -2126.538650266738
+        ],
+        "max": [
+          3957.63054624258,
+          3957.63054624258,
+          2123.4613499332886
+        ],
+        "size": [
+          7915.26109238516,
+          7915.26109248516,
+          4250.000000200027
+        ]
+      },
+      "center_of_mass_mm": [
+        -1.6595435943573747e-11,
+        2.1381449500876036e-12,
+        -1.538650166734476
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671432
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            1948.46134983329
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1951.5386501667201
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            1948.46134983329
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671602
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671887
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016672114
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1951.5386501667201
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 6230240352.77224,
+      "angular_probe": {
+        "seed_mm": [
+          2911.968963790527,
+          0,
+          -1595.2886502417346
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "PF coils.step",
+      "tag": "pf_coils",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "PF coils.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 4838052686.528281,
+          "bbox_mm": {
+            "min": [
+              -2550.0,
+              -2550.0,
+              3770.0
+            ],
+            "max": [
+              2550.0,
+              2550.0,
+              4270.0
+            ],
+            "size": [
+              5100.0,
+              5100.0,
+              500.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.433979062315042e-13,
+            1.5125732065123137e-13,
+            4019.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 5811946.409141118,
+          "minimum_edge_length_mm": 500.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 291.66666666666674
+        },
+        {
+          "id": "PF coils.step:2",
+          "number": 2,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 7037167544.041134,
+          "bbox_mm": {
+            "min": [
+              -4350.0,
+              -4350.0,
+              3490.0
+            ],
+            "max": [
+              4350.0,
+              4350.0,
+              3890.0
+            ],
+            "size": [
+              8700.0,
+              8700.0,
+              400.0
+            ]
+          },
+          "center_of_mass_mm": [
+            5.828428091744216e-12,
+            6.853107142072874e-13,
+            3690.000000000001
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 9173450.548482198,
+          "minimum_edge_length_mm": 400.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 254.54545454545453
+        },
+        {
+          "id": "PF coils.step:3",
+          "number": 3,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2506990937.564655,
+          "bbox_mm": {
+            "min": [
+              -1250.0,
+              -1250.0,
+              3550.0
+            ],
+            "max": [
+              1250.0,
+              1250.0,
+              4250.0
+            ],
+            "size": [
+              2500.0,
+              2500.0,
+              700.0
+            ]
+          },
+          "center_of_mass_mm": [
+            9.738392801577634e-14,
+            3.70603949606557e-14,
+            3899.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 2858849.314766711,
+          "minimum_edge_length_mm": 700.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 323.07692307692315
+        },
+        {
+          "id": "PF coils.step:4",
+          "number": 4,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 11071365210.33213,
+          "bbox_mm": {
+            "min": [
+              -6100.0,
+              -6100.0,
+              1940.0
+            ],
+            "max": [
+              6100.0,
+              6100.0,
+              2490.0
+            ],
+            "size": [
+              12200.0,
+              12200.0,
+              550.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.83597662186862e-12,
+            -3.531032153677475e-14,
+            2215.0000000000005
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 19179423.150165685,
+          "minimum_edge_length_mm": 550.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 275.0000000000002
+        },
+        {
+          "id": "PF coils.step:5",
+          "number": 5,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 4838052686.528281,
+          "bbox_mm": {
+            "min": [
+              -2550.0,
+              -2550.0,
+              -4270.0
+            ],
+            "max": [
+              2550.0,
+              2550.0,
+              -3770.0
+            ],
+            "size": [
+              5100.0,
+              5100.0,
+              500.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.433979062315042e-13,
+            1.5125732065123137e-13,
+            -4019.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 5811946.409141118,
+          "minimum_edge_length_mm": 500.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 291.66666666666674
+        },
+        {
+          "id": "PF coils.step:6",
+          "number": 6,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 7037167544.041134,
+          "bbox_mm": {
+            "min": [
+              -4350.0,
+              -4350.0,
+              -3890.0
+            ],
+            "max": [
+              4350.0,
+              4350.0,
+              -3490.0
+            ],
+            "size": [
+              8700.0,
+              8700.0,
+              400.0
+            ]
+          },
+          "center_of_mass_mm": [
+            5.828428091744216e-12,
+            6.853107142072874e-13,
+            -3690.000000000001
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 9173450.548482198,
+          "minimum_edge_length_mm": 400.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 254.54545454545453
+        },
+        {
+          "id": "PF coils.step:7",
+          "number": 7,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2506990937.564655,
+          "bbox_mm": {
+            "min": [
+              -1250.0,
+              -1250.0,
+              -4250.0
+            ],
+            "max": [
+              1250.0,
+              1250.0,
+              -3550.0
+            ],
+            "size": [
+              2500.0,
+              2500.0,
+              700.0
+            ]
+          },
+          "center_of_mass_mm": [
+            9.738392801577634e-14,
+            3.70603949606557e-14,
+            -3899.9999999999995
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 2858849.314766711,
+          "minimum_edge_length_mm": 700.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 323.07692307692315
+        },
+        {
+          "id": "PF coils.step:8",
+          "number": 8,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 11071365210.33213,
+          "bbox_mm": {
+            "min": [
+              -6100.0,
+              -6100.0,
+              -2490.0
+            ],
+            "max": [
+              6100.0,
+              6100.0,
+              -1940.0
+            ],
+            "size": [
+              12200.0,
+              12200.0,
+              550.0
+            ]
+          },
+          "center_of_mass_mm": [
+            6.83597662186862e-12,
+            -3.531032153677475e-14,
+            -2215.0000000000005
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 19179423.150165685,
+          "minimum_edge_length_mm": 550.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 275.0000000000002
+        }
+      ],
+      "import_success": true,
+      "solid_count": 8,
+      "shell_count": 8,
+      "face_count": 32,
+      "bbox_mm": {
+        "min": [
+          -6100.0,
+          -6100.0,
+          -4270.0
+        ],
+        "max": [
+          6100.0,
+          6100.0,
+          4270.0
+        ],
+        "size": [
+          12200.0,
+          12200.0,
+          8540.0
+        ]
+      },
+      "center_of_mass_mm": [
+        1.845424609554644e-11,
+        -9.80825494028439e-13,
+        9.975268159754832e-13
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            4019.9999999999995
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            4019.9999999999995
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            3690.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            3690.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            3900.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            3900.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2215.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            2215.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -4019.9999999999995
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -4019.9999999999995
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -3690.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -3690.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -3900.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -3900.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -2215.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -2215.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 50907152756.9324,
+      "angular_probe": {
+        "seed_mm": [
+          5569.565217391305,
+          0,
+          -2135.0
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "Plamsa.step",
+      "tag": "Vacuum",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "Plamsa.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 26335689579.50623,
+          "bbox_mm": {
+            "min": [
+              -3419.24988389247,
+              -3419.24988389247,
+              -1137.4359456299708
+            ],
+            "max": [
+              3419.24988389247,
+              3419.24988389247,
+              1116.1064047254602
+            ],
+            "size": [
+              6838.49976778494,
+              6838.49976778494,
+              2253.542350355431
+            ]
+          },
+          "center_of_mass_mm": [
+            -9.641146826000845e-13,
+            2.060541579056247e-13,
+            -12.740709503285629
+          ],
+          "face_count": 2,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 37460472.585066296,
+          "minimum_edge_length_mm": 2303.9172776300097,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 565.7583085809335
+        }
+      ],
+      "import_success": true,
+      "solid_count": 1,
+      "shell_count": 1,
+      "face_count": 2,
+      "bbox_mm": {
+        "min": [
+          -3419.24988389247,
+          -3419.24988389247,
+          -1137.4359456299708
+        ],
+        "max": [
+          3419.24988389247,
+          3419.24988389247,
+          1116.1064047254602
+        ],
+        "size": [
+          6838.49976778494,
+          6838.49976778494,
+          2253.542350355431
+        ]
+      },
+      "center_of_mass_mm": [
+        -9.641146826000845e-13,
+        2.060541579056247e-13,
+        -12.740709503285629
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671482
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "TORUS",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -58.44963944313
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 26335689579.50623,
+      "angular_probe": {
+        "seed_mm": [
+          2630.192218378823,
+          0,
+          -855.7431518355419
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "Toroidal.step",
+      "tag": "tf_coils",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "Toroidal.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879892,
+          "bbox_mm": {
+            "min": [
+              1119.999999969567,
+              -175.0,
+              -3701.6991340022482
+            ],
+            "max": [
+              6020.0,
+              175.0,
+              3698.300866027059
+            ],
+            "size": [
+              4900.0000000304335,
+              350.0,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            3234.061144309606,
+            8.963099971102044e-15,
+            -1.697485608782556
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634997,
+          "minimum_edge_length_mm": 350.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.1917808263307
+        },
+        {
+          "id": "Toroidal.step:2",
+          "number": 2,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879851,
+          "bbox_mm": {
+            "min": [
+              992.6022101696277,
+              218.61635187680668,
+              -3701.6991340022482
+            ],
+            "max": [
+              5716.803102213162,
+              2223.407471458061,
+              3698.300866027059
+            ],
+            "size": [
+              4724.200892043534,
+              2004.7911195812544,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            3039.0233924781537,
+            1106.1140561007453,
+            -1.6974856087739465
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634981,
+          "minimum_edge_length_mm": 349.99999999999864,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082632789
+        },
+        {
+          "id": "Toroidal.step:3",
+          "number": 3,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879897,
+          "bbox_mm": {
+            "min": [
+              745.4819445747979,
+              585.8643452835403,
+              -3701.6991340022482
+            ],
+            "max": [
+              4724.0753792713895,
+              4003.639187858785,
+              3698.300866027059
+            ],
+            "size": [
+              3978.5934346965914,
+              3417.7748425752447,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            2477.434568305379,
+            2078.814432530881,
+            -1.6974856087853663
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635073,
+          "minimum_edge_length_mm": 349.999999999999,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633135
+        },
+        {
+          "id": "Toroidal.step:4",
+          "number": 4,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.8798923,
+          "bbox_mm": {
+            "min": [
+              408.44555432250866,
+              882.4484522122149,
+              -3701.6991340022482
+            ],
+            "max": [
+              3161.55444566228,
+              5300.972930782324,
+              3698.300866027059
+            ],
+            "size": [
+              2753.1088913397716,
+              4418.524478570109,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            1617.030572154807,
+            2800.7791083642855,
+            -1.6974856087816468
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.48416349565,
+          "minimum_edge_length_mm": 349.9999999999968,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633124
+        },
+        {
+          "id": "Toroidal.step:5",
+          "number": 5,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879918,
+          "bbox_mm": {
+            "min": [
+              22.144602204541343,
+              1072.5962522519872,
+              -3701.6991340022482
+            ],
+            "max": [
+              1217.7033863320562,
+              5958.93110422521,
+              3698.300866027059
+            ],
+            "size": [
+              1195.5587841275149,
+              4886.334851973223,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            561.5888241727916,
+            3184.9284886316423,
+            -1.6974856087789403
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635015,
+          "minimum_edge_length_mm": 349.99999999999926,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.1917808263325
+        },
+        {
+          "id": "Toroidal.step:6",
+          "number": 6,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.8799176,
+          "bbox_mm": {
+            "min": [
+              -1217.7033863320562,
+              1072.5962522519872,
+              -3701.6991340022482
+            ],
+            "max": [
+              -22.144602204541258,
+              5958.93110422521,
+              3698.300866027059
+            ],
+            "size": [
+              1195.5587841275149,
+              4886.334851973223,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -561.5888241727913,
+            3184.928488631641,
+            -1.6974856087803452
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635029,
+          "minimum_edge_length_mm": 349.9999999999991,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633272
+        },
+        {
+          "id": "Toroidal.step:7",
+          "number": 7,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.88003,
+          "bbox_mm": {
+            "min": [
+              -3161.55444566228,
+              882.4484522122149,
+              -3701.6991340022482
+            ],
+            "max": [
+              -408.4455543225039,
+              5300.972930782324,
+              3698.300866027059
+            ],
+            "size": [
+              2753.108891339776,
+              4418.524478570109,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -1617.0305721548182,
+            2800.779108364322,
+            -1.69748560879058
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634959,
+          "minimum_edge_length_mm": 349.9999999999969,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.1917808263403
+        },
+        {
+          "id": "Toroidal.step:8",
+          "number": 8,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879884,
+          "bbox_mm": {
+            "min": [
+              -4724.0753792713895,
+              585.8643452835403,
+              -3701.6991340022482
+            ],
+            "max": [
+              -745.4819445747975,
+              4003.639187858785,
+              3698.300866027059
+            ],
+            "size": [
+              3978.593434696592,
+              3417.7748425752447,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -2477.434568305389,
+            2078.8144325308876,
+            -1.6974856088010568
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635101,
+          "minimum_edge_length_mm": 349.9999999999927,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633047
+        },
+        {
+          "id": "Toroidal.step:9",
+          "number": 9,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.8798604,
+          "bbox_mm": {
+            "min": [
+              -5716.803102213162,
+              218.61635187680668,
+              -3701.6991340022482
+            ],
+            "max": [
+              -992.6022101696277,
+              2223.407471458062,
+              3698.300866027059
+            ],
+            "size": [
+              4724.200892043534,
+              2004.7911195812553,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -3039.0233924781523,
+            1106.1140561007453,
+            -1.6974856087762575
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634983,
+          "minimum_edge_length_mm": 349.9999999999978,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.1917808263286
+        },
+        {
+          "id": "Toroidal.step:10",
+          "number": 10,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.8798914,
+          "bbox_mm": {
+            "min": [
+              -6020.0,
+              -175.00000000000014,
+              -3701.6991340022482
+            ],
+            "max": [
+              -1119.999999969567,
+              175.00000000000045,
+              3698.300866027059
+            ],
+            "size": [
+              4900.0000000304335,
+              350.00000000000057,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -3234.0611443096072,
+            5.377859982661227e-14,
+            -1.6974856087822396
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634997,
+          "minimum_edge_length_mm": 350.0,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633067
+        },
+        {
+          "id": "Toroidal.step:11",
+          "number": 11,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879851,
+          "bbox_mm": {
+            "min": [
+              -5716.803102213162,
+              -2223.407471458061,
+              -3701.6991340022482
+            ],
+            "max": [
+              -992.6022101696277,
+              -218.61635187680668,
+              3698.300866027059
+            ],
+            "size": [
+              4724.200892043534,
+              2004.7911195812544,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -3039.0233924781537,
+            -1106.114056100745,
+            -1.6974856087738122
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634981,
+          "minimum_edge_length_mm": 349.99999999999864,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082632789
+        },
+        {
+          "id": "Toroidal.step:12",
+          "number": 12,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879897,
+          "bbox_mm": {
+            "min": [
+              -4724.0753792713895,
+              -4003.639187858785,
+              -3701.6991340022482
+            ],
+            "max": [
+              -745.4819445747979,
+              -585.8643452835403,
+              3698.300866027059
+            ],
+            "size": [
+              3978.5934346965914,
+              3417.7748425752447,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -2477.434568305379,
+            -2078.814432530881,
+            -1.6974856087853663
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635073,
+          "minimum_edge_length_mm": 349.999999999999,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633135
+        },
+        {
+          "id": "Toroidal.step:13",
+          "number": 13,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.87978,
+          "bbox_mm": {
+            "min": [
+              -3161.5544456622815,
+              -5300.972930782324,
+              -3701.6991340022482
+            ],
+            "max": [
+              -408.4455543225081,
+              -882.4484522122152,
+              3698.300866027059
+            ],
+            "size": [
+              2753.1088913397734,
+              4418.524478570109,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -1617.0305721547866,
+            -2800.7791083642546,
+            -1.6974856087603911
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634956,
+          "minimum_edge_length_mm": 349.9999999999968,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082632243
+        },
+        {
+          "id": "Toroidal.step:14",
+          "number": 14,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879913,
+          "bbox_mm": {
+            "min": [
+              -1217.7033863320562,
+              -5958.93110422521,
+              -3701.6991340022482
+            ],
+            "max": [
+              -22.144602204541258,
+              -1072.5962522519872,
+              3698.300866027059
+            ],
+            "size": [
+              1195.5587841275149,
+              4886.334851973223,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            -561.5888241727919,
+            -3184.9284886316423,
+            -1.6974856087824801
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635028,
+          "minimum_edge_length_mm": 349.9999999999991,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633243
+        },
+        {
+          "id": "Toroidal.step:15",
+          "number": 15,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879918,
+          "bbox_mm": {
+            "min": [
+              22.144602204540547,
+              -5958.93110422521,
+              -3701.6991340022482
+            ],
+            "max": [
+              1217.7033863320553,
+              -1072.5962522519874,
+              3698.300866027059
+            ],
+            "size": [
+              1195.5587841275146,
+              4886.334851973223,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            561.5888241727906,
+            -3184.928488631641,
+            -1.6974856087819792
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.484163503,
+          "minimum_edge_length_mm": 349.99999999999864,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633283
+        },
+        {
+          "id": "Toroidal.step:16",
+          "number": 16,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879891,
+          "bbox_mm": {
+            "min": [
+              408.44555432250866,
+              -5300.972930782324,
+              -3701.6991340022482
+            ],
+            "max": [
+              3161.55444566228,
+              -882.4484522122149,
+              3698.300866027059
+            ],
+            "size": [
+              2753.1088913397716,
+              4418.524478570109,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            1617.0305721548052,
+            -2800.779108364286,
+            -1.6974856087820454
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634957,
+          "minimum_edge_length_mm": 349.9999999999968,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633113
+        },
+        {
+          "id": "Toroidal.step:17",
+          "number": 17,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.879913,
+          "bbox_mm": {
+            "min": [
+              745.4819445747974,
+              -4003.6391878587874,
+              -3701.6991340022482
+            ],
+            "max": [
+              4724.075379271388,
+              -585.8643452835395,
+              3698.300866027059
+            ],
+            "size": [
+              3978.5934346965905,
+              3417.774842575248,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            2477.4345683053816,
+            -2078.8144325308967,
+            -1.6974856087902481
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841635106,
+          "minimum_edge_length_mm": 349.999999999999,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082633232
+        },
+        {
+          "id": "Toroidal.step:18",
+          "number": 18,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 2553601283.8798456,
+          "bbox_mm": {
+            "min": [
+              992.6022101696277,
+              -2223.407471458063,
+              -3701.6991340022482
+            ],
+            "max": [
+              5716.803102213162,
+              -218.6163518768077,
+              3698.300866027059
+            ],
+            "size": [
+              4724.200892043534,
+              2004.7911195812553,
+              7400.000000029308
+            ]
+          },
+          "center_of_mass_mm": [
+            3039.0233924781546,
+            -1106.1140561007476,
+            -1.6974856087748897
+          ],
+          "face_count": 10,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 449403.4841634984,
+          "minimum_edge_length_mm": 349.99999999999875,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 182.19178082632766
+        }
+      ],
+      "import_success": true,
+      "solid_count": 18,
+      "shell_count": 18,
+      "face_count": 180,
+      "bbox_mm": {
+        "min": [
+          -6020.0,
+          -5958.93110422521,
+          -3701.6991340022482
+        ],
+        "max": [
+          6020.0,
+          5958.93110422521,
+          3698.300866027059
+        ],
+        "size": [
+          12040.0,
+          11917.86220845042,
+          7400.000000029308
+        ]
+      },
+      "center_of_mass_mm": [
+        -4.435074652377879e-13,
+        2.1686718330130394e-11,
+        -1.6974856015245738
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2319.99004947142,
+            0.0,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2320.0,
+            0.0,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2319.99907673779,
+            0.0,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2319.99907673779,
+            0.0,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2320.0,
+            0.0,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2319.9900494735402,
+            0.0,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.07752978503,
+            793.483329234341,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.08688022331,
+            793.486732515551,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.0860126406196,
+            793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.0860126406196,
+            793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.08688022331,
+            793.486732515551,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.07752978702,
+            793.483329235067,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.21548548891,
+            1491.2608583962901,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22310803603,
+            1491.26725447277,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22240077615,
+            1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22240077615,
+            1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22310803603,
+            1491.26725447277,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.21548549053,
+            1491.26085839766,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.6427876096865391,
+            0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.99502473571,
+            2009.1703193693702,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1160.0,
+            2009.1789367798997,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9995383689,
+            2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9995383689,
+            2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1160.0,
+            2009.1789367798997,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9950247367701,
+            2009.17031937121,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.862044296124,
+            2284.74418763063,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863772187279,
+            2284.7539869883203,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863611864479,
+            2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863611864479,
+            2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863772187279,
+            2284.7539869883203,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.862044296493,
+            2284.74418763272,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.862044296124,
+            2284.74418763063,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86377218727796,
+            2284.7539869883203,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.863611864478,
+            2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.863611864478,
+            2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86377218727796,
+            2284.7539869883203,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86204429649194,
+            2284.74418763272,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.99502473571,
+            2009.1703193693702,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1160.0,
+            2009.1789367798997,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9995383689,
+            2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9995383689,
+            2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1160.0,
+            2009.1789367798997,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9950247367701,
+            2009.17031937121,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.8660254037844388,
+            -0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.2154854889,
+            1491.2608583962901,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22310803603,
+            1491.26725447277,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22240077614,
+            1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22240077614,
+            1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22310803603,
+            1491.26725447277,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.21548549053,
+            1491.26085839766,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.07752978503,
+            793.483329234341,
+            2498.3008660057303
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.08688022331,
+            793.486732515552,
+            -1.69913397294082
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.0860126406196,
+            793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.0860126406196,
+            793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.08688022331,
+            793.486732515552,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.07752978702,
+            793.483329235067,
+            2498.3008660049204
+          ],
+          "direction": [
+            -0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2319.99004947142,
+            2.84116838813889e-13,
+            2498.3008660057303
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2320.0,
+            2.84118057402186e-13,
+            -1.69913397294082
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2319.99907673779,
+            2.84117944335175e-13,
+            -2501.6991339694
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2319.99907673779,
+            2.84117944335175e-13,
+            -2501.6991339694
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2320.0,
+            2.84118057402186e-13,
+            -1.6991339729413901
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2319.9900494735402,
+            2.84116838814148e-13,
+            2498.3008660049204
+          ],
+          "direction": [
+            -1.22464679914735e-16,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.07752978503,
+            -793.483329234341,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.08688022331,
+            -793.486732515551,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.0860126406196,
+            -793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.0860126406196,
+            -793.486416741279,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.08688022331,
+            -793.486732515551,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -2180.07752978702,
+            -793.4833292350661,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.3420201433256691,
+            -0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.21548548891,
+            -1491.2608583962901,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22310803603,
+            -1491.26725447277,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22240077615,
+            -1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22240077615,
+            -1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.22310803603,
+            -1491.26725447277,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1777.21548549053,
+            -1491.26085839766,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.6427876096865391,
+            -0.7660444431189782,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.99502473571,
+            -2009.1703193693702,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1160.0,
+            -2009.1789367798997,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9995383689,
+            -2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9995383689,
+            -2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1160.0,
+            -2009.1789367798997,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -1159.9950247367701,
+            -2009.1703193711999,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.8660254037844385,
+            -0.5000000000000003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.862044296124,
+            -2284.74418763063,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86377218727796,
+            -2284.7539869883203,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.863611864478,
+            -2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.863611864478,
+            -2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86377218727796,
+            -2284.7539869883203,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            -402.86204429649194,
+            -2284.74418763272,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.9848077530122081,
+            -0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.862044296123,
+            -2284.74418763063,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.86377218727796,
+            -2284.7539869883203,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863611864478,
+            -2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.863611864478,
+            -2284.7530777525403,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.86377218727796,
+            -2284.7539869883203,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            402.86204429649194,
+            -2284.74418763272,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.9848077530122081,
+            0.17364817766693003,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.99502473571,
+            -2009.1703193693702,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1160.0,
+            -2009.1789367798997,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9995383689,
+            -2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9995383689,
+            -2009.17813721137,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1160.0,
+            -2009.1789367798997,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1159.9950247367701,
+            -2009.17031937121,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.8660254037844388,
+            0.4999999999999999,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.2154854889,
+            -1491.2608583962901,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22310803603,
+            -1491.26725447277,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22240077614,
+            -1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22240077614,
+            -1491.2666610112599,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.22310803603,
+            -1491.26725447277,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            1777.21548549053,
+            -1491.26085839766,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.6427876096865398,
+            0.7660444431189778,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.07752978503,
+            -793.4833292343419,
+            2498.3008660057303
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.08688022331,
+            -793.4867325155531,
+            -1.69913397294082
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.0860126406196,
+            -793.486416741281,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.0860126406196,
+            -793.486416741281,
+            -2501.6991339694
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.08688022331,
+            -793.4867325155531,
+            -1.6991339729413901
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            2180.07752978702,
+            -793.483329235068,
+            2498.3008660049204
+          ],
+          "direction": [
+            0.3420201433256691,
+            0.9396926207859083,
+            0.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 45964823109.83804,
+      "angular_probe": {
+        "seed_mm": [
+          1167.7591973244148,
+          0,
+          -2776.699133998585
+        ],
+        "inside_count": 54,
+        "angle_count": 72
+      }
+    },
+    {
+      "file": "Vaccume Vessel.step",
+      "tag": "vacuum_vessel",
+      "declared_step_length_prefixes": [
+        "$"
+      ],
+      "imported_length_unit": "mm",
+      "solids": [
+        {
+          "id": "Vaccume Vessel.step:1",
+          "number": 1,
+          "valid": true,
+          "closed_shells": true,
+          "volume_mm3": 9290085087.973572,
+          "bbox_mm": {
+            "min": [
+              -5050.000000100002,
+              -5050.000000100002,
+              -3001.538650266721
+            ],
+            "max": [
+              5050.000000100002,
+              5050.000000100001,
+              2998.4613499332913
+            ],
+            "size": [
+              10100.000000200003,
+              10100.000000200002,
+              6000.000000200012
+            ]
+          },
+          "center_of_mass_mm": [
+            -1.1971892875184686,
+            -4.2437236766369635e-12,
+            -1.5386501666614456
+          ],
+          "face_count": 4,
+          "invalid_face_ids": [],
+          "minimum_face_area_mm2": 77283179.27830903,
+          "minimum_edge_length_mm": 5939.69696196699,
+          "small_face_ids": [],
+          "small_edge_count": 0,
+          "thickness_proxy_mm": 29.9798549429914
+        }
+      ],
+      "import_success": true,
+      "solid_count": 1,
+      "shell_count": 2,
+      "face_count": 4,
+      "bbox_mm": {
+        "min": [
+          -5050.000000100002,
+          -5050.000000100002,
+          -3001.538650266721
+        ],
+        "max": [
+          5050.000000100002,
+          5050.000000100001,
+          2998.4613499332913
+        ],
+        "size": [
+          10100.000000200003,
+          10100.000000200002,
+          6000.000000200012
+        ]
+      },
+      "center_of_mass_mm": [
+        -1.1971892875184686,
+        -4.2437236766369635e-12,
+        -1.5386501666614456
+      ],
+      "analytic_surface_axes": [
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "surface": "CYLINDER",
+          "origin_mm": [
+            0.0,
+            0.0,
+            -1.53865016671489
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "unattached_shell_count": 0,
+      "total_volume_mm3": 9290085087.973572,
+      "angular_probe": {
+        "seed_mm": [
+          2060.5351170976596,
+          0,
+          -2251.5386502417196
+        ],
+        "inside_count": 72,
+        "angle_count": 72
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "first": "Blanket.step:1",
+      "second": "CS Magnet.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "CS Magnet.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "CS Magnet.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "CS Magnet.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "CS Magnet.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "first_wall.step:1",
+      "different_tags": true,
+      "boolean_valid": false,
+      "raw_signed_volume_mm3": 19662897243.238228,
+      "raw_absolute_volume_mm3": 46484334297.66982,
+      "error": "OpenCascade returned an invalid intersection; its volume is not a physical overlap measurement."
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "PF coils.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 11.07136521033213,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "PF coils.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 11.07136521033213,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Plamsa.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 26.33568957950623,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Blanket.step:1",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 9.290085087973573,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "first_wall.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Plamsa.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:1",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.1755607665925667,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "first_wall.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "PF coils.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:2",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.858773986812855,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "PF coils.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:3",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "first_wall.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "PF coils.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:4",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.8587739868128551,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "PF coils.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "CS Magnet.step:5",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 0.5404550957008901,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "PF coils.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 6.23024035277224,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "PF coils.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 6.23024035277224,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Plamsa.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 6.23024035277224,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "first_wall.step:1",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 6.23024035277224,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:1",
+      "second": "PF coils.step:2",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 4.838052686528282,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:1",
+      "second": "PF coils.step:3",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "PF coils.step:3",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:2",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:3",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:4",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 9.290085087973573,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:5",
+      "second": "PF coils.step:6",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 4.838052686528282,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:5",
+      "second": "PF coils.step:7",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "PF coils.step:7",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:6",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:7",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.506990937564655,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "PF coils.step:8",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 9.290085087973573,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:2",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:3",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:4",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:5",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:6",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:7",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:8",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:9",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:10",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:11",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:12",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:13",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:14",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:15",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:16",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:17",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Toroidal.step:18",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Plamsa.step:1",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 9.290085087973573,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:1",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879892,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:2",
+      "second": "Toroidal.step:3",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:2",
+      "second": "Toroidal.step:4",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:2",
+      "second": "Toroidal.step:5",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:2",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:3",
+      "second": "Toroidal.step:4",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:3",
+      "second": "Toroidal.step:5",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:3",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:4",
+      "second": "Toroidal.step:5",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:4",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798925,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:5",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:6",
+      "second": "Toroidal.step:7",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:6",
+      "second": "Toroidal.step:8",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:6",
+      "second": "Toroidal.step:9",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:6",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879918,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:7",
+      "second": "Toroidal.step:8",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:7",
+      "second": "Toroidal.step:9",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:7",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128388003,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:8",
+      "second": "Toroidal.step:9",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:8",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879884,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:9",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798605,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:10",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798916,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:11",
+      "second": "Toroidal.step:12",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:11",
+      "second": "Toroidal.step:13",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:11",
+      "second": "Toroidal.step:14",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:11",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879851,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:12",
+      "second": "Toroidal.step:13",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:12",
+      "second": "Toroidal.step:14",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:12",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838798974,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:13",
+      "second": "Toroidal.step:14",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:13",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.55360128387978,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:14",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:15",
+      "second": "Toroidal.step:16",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:15",
+      "second": "Toroidal.step:17",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:15",
+      "second": "Toroidal.step:18",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:15",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.5536012838799182,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:16",
+      "second": "Toroidal.step:17",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:16",
+      "second": "Toroidal.step:18",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:16",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879891,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:17",
+      "second": "Toroidal.step:18",
+      "different_tags": false,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:17",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879913,
+      "boolean_valid": true,
+      "overlap": false
+    },
+    {
+      "first": "Toroidal.step:18",
+      "second": "Vaccume Vessel.step:1",
+      "different_tags": true,
+      "intersection_mm3": 0,
+      "tolerance_mm3": 2.553601283879846,
+      "boolean_valid": true,
+      "overlap": false
+    }
+  ],
+  "errors": [
+    "Intersection unresolved: Blanket.step:1 / first_wall.step:1."
+  ],
+  "warnings": [],
+  "reader_system_length_unit_mm": 1.0,
+  "assembly_bbox_mm": {
+    "min": [
+      -6100.0,
+      -6100.0,
+      -4270.0
+    ],
+    "max": [
+      6100.0,
+      6100.0,
+      4270.0
+    ],
+    "size": [
+      12200.0,
+      12200.0,
+      8540.0
+    ]
+  },
+  "overall_diameter_m": 12.2,
+  "alignment_note": "All placements retained. Analytic surface axes, bounding boxes, equatorial radial samples, and angular probes are recorded; these are diagnostic checks, not proof of the intended Fusion dimensions.",
+  "equatorial_radial_transitions_2mm_grid": [
+    {
+      "from_radius_mm": 0.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 446.0,
+      "inside": [
+        "CS Magnet.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 752.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 1120.0,
+      "inside": [
+        "Toroidal.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 1502.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 2050.0,
+      "inside": [
+        "Vaccume Vessel.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 2080.0,
+      "inside": [
+        "Blanket.step:1",
+        "Vaccume Vessel.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 2082.0,
+      "inside": [
+        "Blanket.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 2380.0,
+      "inside": [
+        "Blanket.step:1",
+        "first_wall.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 2382.0,
+      "inside": [
+        "first_wall.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 2412.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 2520.0,
+      "inside": [
+        "Plamsa.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 3420.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 3928.0,
+      "inside": [
+        "first_wall.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 3958.0,
+      "inside": [
+        "Blanket.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 5020.0,
+      "inside": [
+        "Vaccume Vessel.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 5050.0,
+      "inside": []
+    },
+    {
+      "from_radius_mm": 5640.0,
+      "inside": [
+        "Toroidal.step:1"
+      ]
+    },
+    {
+      "from_radius_mm": 6020.0,
+      "inside": []
+    }
+  ],
+  "conversion_ready": false
+}

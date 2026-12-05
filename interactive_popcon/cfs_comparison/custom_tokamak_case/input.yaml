@@ -1,0 +1,97 @@
+# Custom Tokamak: fictional benchmark machine (explorer preset "Custom Tokamak").
+# Same CFS 9.0.0 algorithm recipe as fire_case/input.yaml (core power balance,
+# radiation, bootstrap-corrected neoclassical Ohmic heating, H-mode screen).
+algorithms:
+  - read_atomic_data
+  - set_up_impurity_concentration_array
+  - calc_minor_radius_from_inverse_aspect_ratio
+  - calc_separatrix_elongation_from_areal_elongation
+  - calc_elongation_at_psi95_from_areal_elongation
+  - calc_separatrix_triangularity_from_triangularity95
+  - calc_plasma_volume
+  - calc_plasma_surface_area
+  - calc_f_shaping_for_qstar
+  - calc_q_star_from_plasma_current
+  - calc_average_ion_mass
+  - calc_average_ion_temp_from_temperature_ratio
+  - calc_zeff_and_dilution_due_to_impurities
+  - calc_plasma_stored_energy
+  - read_confinement_scalings
+  - solve_energy_confinement_scaling_for_input_power
+  - calc_beta_toroidal
+  - calc_beta_poloidal
+  - calc_beta_total
+  - calc_beta_normalized
+  - define_radial_grid
+  - calc_analytic_profiles
+  - calc_bremsstrahlung_radiation
+  - calc_P_rad_hydrogen_bremsstrahlung
+  - calc_synchrotron_radiation
+  - calc_intrinsic_radiated_power_from_core
+  - calc_bootstrap_fraction
+  - calc_inductive_plasma_current
+  - calc_Spitzer_loop_resistivity
+  - calc_resistivity_trapped_enhancement
+  - calc_neoclassical_loop_resistivity
+  - calc_loop_voltage
+  - calc_ohmic_power
+  - calc_fusion_power
+  - calc_auxiliary_power
+  - calc_fusion_gain
+  - calc_power_crossing_separatrix
+  - calc_LH_transition_threshold_power
+  - calc_ratio_P_LH
+  - calc_greenwald_density_limit
+  - calc_greenwald_fraction
+
+grid:
+  average_electron_density:  # volume average, 10^19 m^-3 (0.2 to 3.0 in site units)
+    min: 2.0
+    max: 30.0
+    num: 141
+  average_electron_temp:     # volume average, keV
+    min: 2.0
+    max: 25.0
+    num: 116
+
+major_radius: 3.0                    # m
+inverse_aspect_ratio: 0.3333333333333333  # a = 1.0 m
+magnetic_field_on_axis: 8.0          # T
+plasma_current: 9.0e+6               # A
+# CFS geometry is defined by the areal elongation kappa_A = A / (pi a^2).
+# A = 5.27897 m^2 is the area of the kappa = 1.70, delta = 0.30 separatrix used
+# by the explorer's shaped geometry (Basic uses the same area as an ellipse), so the poloidal area is the same in both.
+areal_elongation: 1.6803481722146076
+elongation_ratio_sep_to_areal: 1.0116950927851411  # 1.70 / kappa_A
+# No equilibrium is available for the 95% surface. Use the usual system-code
+# relations kappa_95 = kappa_sep / 1.12 and delta_95 = delta_sep / 1.5.
+# They only enter q* (bootstrap current) and diagnostics here.
+elongation_ratio_areal_to_psi95: 1.107052913459036  # kappa_A / kappa_95
+triangularity_psi95: 0.2
+triangularity_ratio_sep_to_psi95: 1.5  # 0.30 / 0.20
+
+fusion_reaction: DTFusionBoschHale
+heavier_fuel_species_fraction: 0.5      # tritium fraction of D+T
+ion_to_electron_temp_ratio: 1.0
+electron_density_peaking: 1.25          # n(0)/<n>_vol
+ion_density_peaking: 1.25               # same peaking for fuel ions
+temperature_peaking: 1.8                # T(0)/<T>_vol for electrons and ions
+# CFS define_radial_grid uses its default of 50 points.
+
+energy_confinement_scaling: ITER98y2
+confinement_time_scalar: 1.1
+confinement_power_scaling: H_mode_Martin
+confinement_threshold_scalar: 1.0
+# CFS calc_resistivity_trapped_enhancement uses its default method 3.
+fraction_of_external_power_coupled: 1.0   # absorbed = launched auxiliary power
+
+# Pure D–T, as in explorer Basic and Advanced. CFS needs at least one species
+# here, so He and Be are listed with zero concentration: Zeff = 1, no fuel
+# dilution and no impurity radiation. The algorithm recipe is unchanged.
+intrinsic_impurity_concentration:
+  Helium: 0.0
+  Beryllium: 0.0
+radiated_power_method: Radas
+radiated_power_scalar: 1.0
+# Reuse the existing He and Be RADAS tables made for the FIRE case.
+radas_dir: CASE_DIR/../radas_dir

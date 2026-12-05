@@ -1,0 +1,3 @@
+cfspopcon==9.0.0
+radas==1!1.0.1
+jupyterlab>=4,<5

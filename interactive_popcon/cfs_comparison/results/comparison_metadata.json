@@ -1,0 +1,342 @@
+{
+  "cfspopcon_version": "9.0.0",
+  "radas_version": "1!1.0.1",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "xarray": "2026.9.0",
+    "scipy": "1.18.1",
+    "pint": "0.25.3",
+    "pint-xarray": "0.6.1",
+    "netcdf4": "1.7.4"
+  },
+  "input": {
+    "algorithms": [
+      "read_atomic_data",
+      "set_up_impurity_concentration_array",
+      "calc_minor_radius_from_inverse_aspect_ratio",
+      "calc_separatrix_elongation_from_areal_elongation",
+      "calc_elongation_at_psi95_from_areal_elongation",
+      "calc_separatrix_triangularity_from_triangularity95",
+      "calc_plasma_volume",
+      "calc_plasma_surface_area",
+      "calc_f_shaping_for_qstar",
+      "calc_q_star_from_plasma_current",
+      "calc_average_ion_mass",
+      "calc_average_ion_temp_from_temperature_ratio",
+      "calc_zeff_and_dilution_due_to_impurities",
+      "calc_plasma_stored_energy",
+      "read_confinement_scalings",
+      "solve_energy_confinement_scaling_for_input_power",
+      "calc_beta_toroidal",
+      "calc_beta_poloidal",
+      "calc_beta_total",
+      "calc_beta_normalized",
+      "define_radial_grid",
+      "calc_analytic_profiles",
+      "calc_bremsstrahlung_radiation",
+      "calc_P_rad_hydrogen_bremsstrahlung",
+      "calc_synchrotron_radiation",
+      "calc_intrinsic_radiated_power_from_core",
+      "calc_bootstrap_fraction",
+      "calc_inductive_plasma_current",
+      "calc_Spitzer_loop_resistivity",
+      "calc_resistivity_trapped_enhancement",
+      "calc_neoclassical_loop_resistivity",
+      "calc_loop_voltage",
+      "calc_ohmic_power",
+      "calc_fusion_power",
+      "calc_auxiliary_power",
+      "calc_fusion_gain",
+      "calc_power_crossing_separatrix",
+      "calc_LH_transition_threshold_power",
+      "calc_ratio_P_LH",
+      "calc_greenwald_density_limit",
+      "calc_greenwald_fraction"
+    ],
+    "grid": {
+      "average_electron_density": {
+        "min": 5.0,
+        "max": 80.0,
+        "num": 76
+      },
+      "average_electron_temp": {
+        "min": 2.0,
+        "max": 20.0,
+        "num": 37
+      }
+    },
+    "major_radius": 2.14,
+    "inverse_aspect_ratio": 0.27803738317757004,
+    "magnetic_field_on_axis": 10.0,
+    "plasma_current": 7700000.0,
+    "areal_elongation": 1.8521809633178696,
+    "elongation_ratio_sep_to_areal": 1.079808096298181,
+    "elongation_ratio_areal_to_psi95": 1.0464299227784575,
+    "triangularity_psi95": 0.4,
+    "triangularity_ratio_sep_to_psi95": 1.75,
+    "fusion_reaction": "DTFusionBoschHale",
+    "heavier_fuel_species_fraction": 0.5,
+    "ion_to_electron_temp_ratio": 1.0,
+    "electron_density_peaking": 1.2,
+    "ion_density_peaking": 1.2,
+    "temperature_peaking": 2.0,
+    "energy_confinement_scaling": "ITER98y2",
+    "confinement_time_scalar": 1.07,
+    "confinement_power_scaling": "H_mode_Martin",
+    "confinement_threshold_scalar": 1.0,
+    "fraction_of_external_power_coupled": 1.0,
+    "intrinsic_impurity_concentration": {
+      "Helium": 0.02,
+      "Beryllium": 0.03
+    },
+    "radiated_power_method": "Radas",
+    "radiated_power_scalar": 1.0,
+    "radas_dir": "CASE_DIR/../radas_dir"
+  },
+  "defaults": {
+    "radial_points": 50,
+    "trapped_enhancement_method": 3,
+    "spitzer_coulomb_logarithm": 17
+  },
+  "geometry": {
+    "minor_radius": 0.595,
+    "elongation_psi95": 1.7699999999999998,
+    "separatrix_elongation": 2.0,
+    "separatrix_triangularity": 0.7000000000000001
+  },
+  "H98_cases": [
+    0.8,
+    1.0,
+    1.07,
+    1.2
+  ],
+  "reference": {
+    "density_20": 4.4,
+    "temperature_keV": 6.0
+  },
+  "units": {
+    "fusion_MW": "MW",
+    "neutron_MW": "MW",
+    "alpha_MW": "MW",
+    "ohmic_MW": "MW",
+    "absorbed_MW": "MW",
+    "launched_MW": "MW",
+    "external_MW": "MW",
+    "Q_native": "1",
+    "energy_MJ": "MJ",
+    "tau_s": "s",
+    "loss_MW": "MW",
+    "separatrix_native_MW": "MW",
+    "brem_MW": "MW",
+    "hydrogen_brem_MW": "MW",
+    "synchrotron_MW": "MW",
+    "radiation_MW": "MW",
+    "volume_m3": "m\u00b3",
+    "surface_m2": "m\u00b2",
+    "zeff": "1",
+    "fuel_fraction": "1",
+    "central_temperature_keV": "keV",
+    "central_density_20": "10\u00b2\u2070 m\u207b\u00b3",
+    "density_peak": "1",
+    "temperature_peak": "1",
+    "ion_temperature_keV": "keV",
+    "beta_N": "% m T/MA",
+    "greenwald_fraction": "1",
+    "lh_MW": "MW",
+    "h_mode_margin": "1",
+    "bootstrap_fraction": "1",
+    "fuel_mass_amu": "u",
+    "aux_MW": "MW",
+    "separatrix_MW": "MW",
+    "Q": "1",
+    "cross_section_m2": "m\u00b2",
+    "density_weighted_temperature_keV": "keV",
+    "line_density_20": "10\u00b2\u2070 m\u207b\u00b3",
+    "atomic_impurity_MW": "MW"
+  },
+  "coordinates": {
+    "density_20": "Volume-averaged electron density in 10^20 m^-3",
+    "temperature_keV": "Volume-averaged electron temperature in keV",
+    "axis_order": [
+      "dim_average_electron_density",
+      "dim_average_electron_temp"
+    ]
+  },
+  "definitions": {
+    "aux_MW": "Signed P_in - P_alpha - P_ohmic. Negative means a heating surplus.",
+    "Q": "P_fusion / signed required absorbed auxiliary power when positive and valid.",
+    "Q_native": "P_fusion / max(P_ohmic + P_auxiliary_launched, 1 W).",
+    "loss_MW": "Confinement-derived total thermal loss (CFS P_in).",
+    "separatrix_MW": "Unclipped P_in - P_radiation. CFS clips its native separatrix power at zero.",
+    "brem_MW": "Standalone relativistic bremsstrahlung estimate using Zeff. The RADAS total instead combines hydrogen bremsstrahlung, synchrotron, and an impurity term containing lines and continuum.",
+    "valid": "Finite signed auxiliary, separatrix, fusion and confinement time, positive total loss and confinement time, nonnegative separatrix balance, bootstrap fraction <= 1. H-mode margin is advisory.",
+    "atomic_extrapolation": "At least one sampled radial density or temperature falls outside a RADAS table. This is advisory and does not mask contours."
+  },
+  "atomic_data": {
+    "config": {
+      "globals": {
+        "evolution_start": {
+          "value": 1e-08,
+          "units": "s"
+        },
+        "evolution_stop": {
+          "value": 100.0,
+          "units": "s"
+        },
+        "ne_tau": {
+          "value": [
+            5e+16
+          ],
+          "units": "m^-3 s"
+        },
+        "electron_density_resolution": 12,
+        "electron_temp_resolution": 40
+      },
+      "data_file_config": {
+        "adf11": {
+          "effective_recombination": {
+            "prefix": "ACD",
+            "code": 1,
+            "stored_units": "cm**3 / s",
+            "desired_units": "m**3 / s"
+          },
+          "effective_ionisation": {
+            "prefix": "SCD",
+            "code": 2,
+            "stored_units": "cm**3 / s",
+            "desired_units": "m**3 / s"
+          },
+          "charge_exchange_cross_coupling": {
+            "prefix": "CCD",
+            "code": 3,
+            "stored_units": "cm**3 / s",
+            "desired_units": "m**3 / s"
+          },
+          "recombination_and_bremsstrahlung": {
+            "prefix": "PRB",
+            "code": 4,
+            "stored_units": "W cm**3",
+            "desired_units": "W m**3"
+          },
+          "charge_exchange_emission": {
+            "prefix": "PRC",
+            "code": 5,
+            "stored_units": "W cm**3",
+            "desired_units": "W m**3"
+          },
+          "parent_cross_coupling": {
+            "prefix": "QCD",
+            "code": 6
+          },
+          "cross_coupling": {
+            "prefix": "XCD",
+            "code": 7
+          },
+          "line_emission_from_excitation": {
+            "prefix": "PLT",
+            "code": 8,
+            "stored_units": "W cm**3",
+            "desired_units": "W m**3"
+          },
+          "specific_line_emission": {
+            "prefix": "PLS",
+            "code": 9
+          },
+          "mean_charge_state": {
+            "prefix": "ZCD",
+            "code": 10
+          },
+          "mean_charge_state_squared": {
+            "prefix": "YCD",
+            "code": 11
+          },
+          "mean_ionisation_potential": {
+            "prefix": "ECD",
+            "code": 12,
+            "stored_units": "eV",
+            "desired_units": "eV"
+          }
+        }
+      },
+      "species": {
+        "helium": {
+          "atomic_symbol": "He",
+          "atomic_number": 2,
+          "data_files": {
+            "effective_recombination": 1996,
+            "effective_ionisation": 1996,
+            "line_emission_from_excitation": 1996,
+            "recombination_and_bremsstrahlung": 1996,
+            "charge_exchange_cross_coupling": 1996,
+            "charge_exchange_emission": 1996,
+            "mean_ionisation_potential": 1996
+          }
+        },
+        "beryllium": {
+          "atomic_symbol": "Be",
+          "atomic_number": 4,
+          "data_files": {
+            "effective_recombination": 1996,
+            "effective_ionisation": 1996,
+            "line_emission_from_excitation": 1996,
+            "recombination_and_bremsstrahlung": 1996,
+            "charge_exchange_cross_coupling": 1989,
+            "charge_exchange_emission": 1989,
+            "mean_ionisation_potential": 1996
+          }
+        }
+      }
+    },
+    "files": {
+      "helium.nc": {
+        "sha256": "7a524acb7ef2906d28b24ba3a82b67cef4734b0038f58061cfb89bbc5a6c1952",
+        "radas_version": "1!1.0.1",
+        "ranges": {
+          "electron_density": [
+            49999999500797.3,
+            2.0000000199681083e+21
+          ],
+          "electron_temp": [
+            0.2000921266122983,
+            15006.865839882254
+          ]
+        },
+        "units": {
+          "electron_density": "1 / meter ** 3",
+          "electron_temp": "electron_volt"
+        }
+      },
+      "beryllium.nc": {
+        "sha256": "5dd95063db591aa5097d76224ff2ed70d74a380f334cae27c99238779ca01c09",
+        "radas_version": "1!1.0.1",
+        "ranges": {
+          "electron_density": [
+            10000000000.0,
+            2.999991332716144e+21
+          ],
+          "electron_temp": [
+            0.2000921266122983,
+            10004.606230728414
+          ]
+        },
+        "units": {
+          "electron_density": "1 / meter ** 3",
+          "electron_temp": "electron_volt"
+        }
+      }
+    },
+    "source": "https://open.adas.ac.uk/"
+  },
+  "sources": {
+    "FIRE": "https://bp-pub.pppl.gov/pub_report/2002/PPPL-3646.pdf",
+    "CFS example": "https://github.com/cfs-energy/cfspopcon/tree/527ce6bd490a003a56e336dfa9a0949cd8d7ed1a/example_cases/SPARC_PRD",
+    "CFS glossary": "https://cfspopcon.readthedocs.io/en/latest/doc_sources/physics_glossary.html",
+    "D\u2013T reactivity": "https://doi.org/10.1088/0029-5515/32/4/I07",
+    "ITPA20": "https://doi.org/10.1088/1741-4326/abdb91"
+  },
+  "sha256": {
+    "benchmark_results.json": "d36ac7750fb7567778c5a8746059309e7f919fffcb73315f56f037e621d026f1",
+    "fire_grid.nc": "5cca4946bca644510b66e20df9affadad2f5c347c6199977e6630b7faae91527",
+    "fire_point.nc": "7600f28ef5a04ce4586b0543c2136d30d9bb6a489c3e38cc6f86ee0200ec4e80"
+  }
+}

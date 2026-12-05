@@ -1,0 +1,12 @@
+.conda-env/
+__pycache__/
+
+# The DAGMC geometry outputs (dagmc/, reports/, plots/, repaired/) are tracked
+# because part_2, first_wall_flux and part_2_slab_comparison read them.
+# Overrides the repository-wide "outputs/" rule.
+!outputs/
+# Old builds (and outputs of removed scripts), test transport runs and a
+# duplicate mesh copy are not needed.
+outputs/previous/
+outputs/simulation/
+outputs/reports/mesh_check_copy.h5m

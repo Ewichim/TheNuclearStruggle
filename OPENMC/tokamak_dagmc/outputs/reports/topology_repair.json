@@ -1,0 +1,363 @@
+{
+  "fingerprint": {
+    "sources": {
+      "Blanket.step": "89629bfa0898a4f384cd008685c81389f85a11138dba4437f5e808e29a93d5c3",
+      "CS Magnet.step": "9640dc2208d831a41a4bb64370633e723c75efb08d1941e412c168e57c32d964",
+      "first_wall.step": "82cadc3717ae558e5548a7c97eea0b64ae5eaeab11705e4b4d0b0c30e184606f",
+      "PF coils.step": "b6571730602285bcd76b77d391ff6ce6d8eca3d16d44a2ea3e20d47133d6d3ae",
+      "Plamsa.step": "bb8f82627fad86ad83ae49a14bb1957e00240036bb8da906e589a7f1e4df0cba",
+      "Toroidal.step": "473a70742858b684d254a0d2c424bb9f3d49ea7a0f86ada1b040e0d7d77f14dc",
+      "Vaccume Vessel.step": "e8f6009a3c4cd9c4c3432967b6875ddfe037547c494be9d29c881caa2fe36549"
+    },
+    "config_sha256": "4719b416824d46b2325756d7e1a3a86c4b9493f4f2cae1df6e402c3c7c31cc1c"
+  },
+  "verified": true,
+  "source_files_modified": false,
+  "operation": "Reuse matching shell topology, with opposite shell orientation across interfaces.",
+  "coordinate_transforms": "none",
+  "matching_tolerance_mm": 1e-05,
+  "interfaces": [
+    {
+      "name": "blanket inner / first-wall outer",
+      "face_comparisons": [
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 5.592652940435457e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 5.755137921866821e-15,
+          "maximum_bbox_difference_mm": 9.094947017729282e-13,
+          "maximum_sampled_edge_distance_mm": 4.796452938018999e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 6.206093559720185e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 3.885363069147175e-12
+        },
+        {
+          "surface_type": "CYLINDER",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 1.1658637527882802e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 2.4170153239389606e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 3.865352482534945e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 3.970910528681311e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 3.6662903532026344e-12
+        },
+        {
+          "surface_type": "TORUS",
+          "relative_area_difference": 5.960678561934165e-15,
+          "maximum_bbox_difference_mm": 1.3642420526593924e-12,
+          "maximum_sampled_edge_distance_mm": 4.575806951265374e-12
+        }
+      ]
+    },
+    {
+      "name": "blanket outer / vessel inner",
+      "face_comparisons": [
+        {
+          "surface_type": "CYLINDER",
+          "relative_area_difference": 0.0,
+          "maximum_bbox_difference_mm": 0.0,
+          "maximum_sampled_edge_distance_mm": 1.005619330734596e-11
+        },
+        {
+          "surface_type": "BSPLINE",
+          "relative_area_difference": 3.8821932364098647e-16,
+          "maximum_bbox_difference_mm": 9.094947017729282e-13,
+          "maximum_sampled_edge_distance_mm": 1.005619330734596e-11
+        }
+      ]
+    }
+  ],
+  "resolved_errors": [
+    "Intersection unresolved: Blanket.step:1 / first_wall.step:1."
+  ],
+  "blanket_volume_before_mm3": 208464963131.9135,
+  "blanket_volume_after_mm3": 208464963131.91376,
+  "blanket_relative_volume_change": 1.1711350499005028e-15,
+  "solids": [
+    {
+      "index": 0,
+      "file": "Blanket.step",
+      "solid_number": 1,
+      "tag": "shielding",
+      "volume_mm3": 208464963131.91376
+    },
+    {
+      "index": 1,
+      "file": "CS Magnet.step",
+      "solid_number": 1,
+      "tag": "cs_magnet",
+      "volume_mm3": 2175560766.5925665
+    },
+    {
+      "index": 2,
+      "file": "CS Magnet.step",
+      "solid_number": 2,
+      "tag": "cs_magnet",
+      "volume_mm3": 858773986.8128549
+    },
+    {
+      "index": 3,
+      "file": "CS Magnet.step",
+      "solid_number": 3,
+      "tag": "cs_magnet",
+      "volume_mm3": 540455095.7008901
+    },
+    {
+      "index": 4,
+      "file": "CS Magnet.step",
+      "solid_number": 4,
+      "tag": "cs_magnet",
+      "volume_mm3": 858773986.812855
+    },
+    {
+      "index": 5,
+      "file": "CS Magnet.step",
+      "solid_number": 5,
+      "tag": "cs_magnet",
+      "volume_mm3": 540455095.7008901
+    },
+    {
+      "index": 6,
+      "file": "first_wall.step",
+      "solid_number": 1,
+      "tag": "first_wall",
+      "volume_mm3": 6230240352.77224
+    },
+    {
+      "index": 7,
+      "file": "PF coils.step",
+      "solid_number": 1,
+      "tag": "pf_coils",
+      "volume_mm3": 4838052686.528281
+    },
+    {
+      "index": 8,
+      "file": "PF coils.step",
+      "solid_number": 2,
+      "tag": "pf_coils",
+      "volume_mm3": 7037167544.041134
+    },
+    {
+      "index": 9,
+      "file": "PF coils.step",
+      "solid_number": 3,
+      "tag": "pf_coils",
+      "volume_mm3": 2506990937.564655
+    },
+    {
+      "index": 10,
+      "file": "PF coils.step",
+      "solid_number": 4,
+      "tag": "pf_coils",
+      "volume_mm3": 11071365210.33213
+    },
+    {
+      "index": 11,
+      "file": "PF coils.step",
+      "solid_number": 5,
+      "tag": "pf_coils",
+      "volume_mm3": 4838052686.528281
+    },
+    {
+      "index": 12,
+      "file": "PF coils.step",
+      "solid_number": 6,
+      "tag": "pf_coils",
+      "volume_mm3": 7037167544.041134
+    },
+    {
+      "index": 13,
+      "file": "PF coils.step",
+      "solid_number": 7,
+      "tag": "pf_coils",
+      "volume_mm3": 2506990937.564655
+    },
+    {
+      "index": 14,
+      "file": "PF coils.step",
+      "solid_number": 8,
+      "tag": "pf_coils",
+      "volume_mm3": 11071365210.33213
+    },
+    {
+      "index": 15,
+      "file": "Plamsa.step",
+      "solid_number": 1,
+      "tag": "Vacuum",
+      "volume_mm3": 26335689579.50623
+    },
+    {
+      "index": 16,
+      "file": "Toroidal.step",
+      "solid_number": 1,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879892
+    },
+    {
+      "index": 17,
+      "file": "Toroidal.step",
+      "solid_number": 2,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879851
+    },
+    {
+      "index": 18,
+      "file": "Toroidal.step",
+      "solid_number": 3,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879897
+    },
+    {
+      "index": 19,
+      "file": "Toroidal.step",
+      "solid_number": 4,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.8798923
+    },
+    {
+      "index": 20,
+      "file": "Toroidal.step",
+      "solid_number": 5,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879918
+    },
+    {
+      "index": 21,
+      "file": "Toroidal.step",
+      "solid_number": 6,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.8799176
+    },
+    {
+      "index": 22,
+      "file": "Toroidal.step",
+      "solid_number": 7,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.88003
+    },
+    {
+      "index": 23,
+      "file": "Toroidal.step",
+      "solid_number": 8,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879884
+    },
+    {
+      "index": 24,
+      "file": "Toroidal.step",
+      "solid_number": 9,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.8798604
+    },
+    {
+      "index": 25,
+      "file": "Toroidal.step",
+      "solid_number": 10,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.8798914
+    },
+    {
+      "index": 26,
+      "file": "Toroidal.step",
+      "solid_number": 11,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879851
+    },
+    {
+      "index": 27,
+      "file": "Toroidal.step",
+      "solid_number": 12,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879897
+    },
+    {
+      "index": 28,
+      "file": "Toroidal.step",
+      "solid_number": 13,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.87978
+    },
+    {
+      "index": 29,
+      "file": "Toroidal.step",
+      "solid_number": 14,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879913
+    },
+    {
+      "index": 30,
+      "file": "Toroidal.step",
+      "solid_number": 15,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879918
+    },
+    {
+      "index": 31,
+      "file": "Toroidal.step",
+      "solid_number": 16,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879891
+    },
+    {
+      "index": 32,
+      "file": "Toroidal.step",
+      "solid_number": 17,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.879913
+    },
+    {
+      "index": 33,
+      "file": "Toroidal.step",
+      "solid_number": 18,
+      "tag": "tf_coils",
+      "volume_mm3": 2553601283.8798456
+    },
+    {
+      "index": 34,
+      "file": "Vaccume Vessel.step",
+      "solid_number": 1,
+      "tag": "vacuum_vessel",
+      "volume_mm3": 9290085087.973572
+    }
+  ],
+  "assembly_path": "/home/youeric/openmc-projects/ZachClass/OPENMC/tokamak_dagmc/outputs/repaired/assembly_shared_interfaces_mm.brep",
+  "assembly_sha256": "87a9ffe2746782bab61692b5965bdb1d010e58d6ceaad8c01b95f44bfd8e8a93",
+  "full_imprint_solid_count": 35,
+  "full_imprint_valid": true,
+  "maximum_individual_volume_change_in_imprint": 0.0,
+  "remaining_overlaps": "No positive intersections at the inspection tolerance; formerly unresolved interfaces now return valid zero-volume intersections.",
+  "limits": "Face matching uses geometric invariants and sampled trim distances. This is a topology repair within the stated tolerance, not a CAD redesign."
+}

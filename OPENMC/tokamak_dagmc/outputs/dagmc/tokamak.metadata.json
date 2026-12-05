@@ -1,0 +1,6 @@
+{
+  "change": "Add sparse FACETING_TOL on the file meshset, retaining the original tag.",
+  "faceting_estimate_cm": 1.925127528243259,
+  "triangle_coordinates_changed": false,
+  "limit": "Extent-based writer estimate, not measured maximum mesh deviation."
+}
